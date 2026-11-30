@@ -15,8 +15,12 @@ MonoBehaviour:
   converationLines:
   - speakerName: ???
     dialogueLine: "Encuentra una foto y un objeto representativo del cuerpo y te
-      dir\xE9 los secretos de Monteviejo."
+      dir\xE9 los secretos de Monteviejo. \xBFLos has encontrado ya?"
     eventType: 0
     optionalParameter: 
-    options: []
+    options:
+    - optionText: "Todav\xEDa no "
+      nextDialogue: {fileID: 11400000, guid: 94b5449c3323a134a8877b168adf883f, type: 2}
+    - optionText: "S\xED, ya los tengo"
+      nextDialogue: {fileID: 11400000, guid: 73da2e7e97be14e47bcc9b0434fea02f, type: 2}
     itemsToGive: []
