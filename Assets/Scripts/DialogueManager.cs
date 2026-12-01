@@ -20,7 +20,7 @@ public class DialogueManager : MonoBehaviour
     public GameObject option3;
     public GameObject option4;
     private List<string> lines;
-    public float textSpeed = 0.2f;
+    public float textSpeed = 0.03f;
     private List<string> nameQHabla;
 
     public List<Option> opcionesActuales;
@@ -31,6 +31,7 @@ public class DialogueManager : MonoBehaviour
     public GameObject itemsVisuals;
     public Image itemIMG;
     public TextMeshProUGUI itemText;
+    private bool avanzarDialogo = false;
     void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
@@ -68,7 +69,7 @@ public class DialogueManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space) && ct != null)
+        if ((Input.GetKeyDown(KeyCode.Space) || avanzarDialogo) && ct != null)
         {
             if (textComponet.text == lines[index])
             {
@@ -79,9 +80,11 @@ public class DialogueManager : MonoBehaviour
                 StopAllCoroutines();
                 textComponet.text = lines[index];
             }
+            avanzarDialogo = false;
         }
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) || avanzarDialogo)
         {
+            avanzarDialogo = false;
             padre1.SetActive(false);
             padre2.SetActive(false);
             option1.SetActive(false);
@@ -257,6 +260,11 @@ public class DialogueManager : MonoBehaviour
     public void Opcion4()
     {
         DecirDialogo(opcionesActuales[3].nextDialogue);
+    }
+
+    public void AvanzarDialogo() 
+    {
+        avanzarDialogo = true;
     }
 
 
