@@ -4503,6 +4503,7 @@ MonoBehaviour:
   tiempoEsperaBanio: 6
   accionActual: 0
   pausa: {fileID: 847641160}
+  pausar: 0
   objetoCabeza: {fileID: 71467869}
   comer: {fileID: 21300000, guid: 2c4b8e70a82a73844b2425294de69525, type: 3}
   banio: {fileID: 21300000, guid: 11c74bb13c8d37341ae7e0373d38bca1, type: 3}
@@ -9649,7 +9650,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -43936,6 +43937,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1240781502}
+    - targetCorrespondingSourceObject: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1240781505}
+    - targetCorrespondingSourceObject: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1240781508}
   m_SourcePrefab: {fileID: 100100000, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
 --- !u!1 &1240781499 stripped
 GameObject:
@@ -43964,6 +43971,40 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -7432828601640523201, guid: 1ca38772f0d42f74c856312bc4564f91, type: 3}
+--- !u!114 &1240781505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1240781499}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
+--- !u!114 &1240781508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1240781499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e4066387b85a6449a52002029eef891, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ct: {fileID: 11400000, guid: 5f058216e02978849b52cf9103979a1e, type: 2}
+  nma: {fileID: 1570082601}
+  aldeGen: {fileID: 1570082602}
+  anteriorPos: {x: 0, y: 0, z: 0}
 --- !u!1 &1241338625 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5032820888572948672, guid: a877bc0f48082b44cbdb188a0955f5d8, type: 3}
@@ -52548,6 +52589,7 @@ MonoBehaviour:
   tiempoEsperaBanio: 3
   accionActual: 0
   pausa: {fileID: 847641160}
+  pausar: 0
   objetoCabeza: {fileID: 1780635437}
   comer: {fileID: 21300000, guid: 2c4b8e70a82a73844b2425294de69525, type: 3}
   banio: {fileID: 21300000, guid: 11c74bb13c8d37341ae7e0373d38bca1, type: 3}
@@ -55868,6 +55910,7 @@ MonoBehaviour:
   tiempoEsperaBanio: 3
   accionActual: 0
   pausa: {fileID: 847641160}
+  pausar: 0
   objetoCabeza: {fileID: 2036949540}
   comer: {fileID: 21300000, guid: 2c4b8e70a82a73844b2425294de69525, type: 3}
   banio: {fileID: 21300000, guid: 11c74bb13c8d37341ae7e0373d38bca1, type: 3}
@@ -70859,6 +70902,7 @@ MonoBehaviour:
   tiempoEsperaBanio: 3
   accionActual: 0
   pausa: {fileID: 847641160}
+  pausar: 0
   objetoCabeza: {fileID: 493535468}
   comer: {fileID: 21300000, guid: 2c4b8e70a82a73844b2425294de69525, type: 3}
   banio: {fileID: 21300000, guid: 11c74bb13c8d37341ae7e0373d38bca1, type: 3}
@@ -74263,6 +74307,19 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -7432828601640523201, guid: 4a304e2e7d0439640969f91d4a21810d, type: 3}
+--- !u!114 &2134354914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2134354909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb0d58a89c2c48d4f9d3c23e327b5bed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ct: {fileID: 11400000, guid: 6ace9f2f02f8c4e499132410f22387d9, type: 2}
 --- !u!1001 &2135772463
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -74659,6 +74716,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5161659604053791734, guid: c070a66108c7f554f9088b0a53f9744e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2134354912}
+    - targetCorrespondingSourceObject: {fileID: 5161659604053791734, guid: c070a66108c7f554f9088b0a53f9744e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2134354914}
   m_SourcePrefab: {fileID: 100100000, guid: c070a66108c7f554f9088b0a53f9744e, type: 3}
 --- !u!1001 &1887851713238834243
 PrefabInstance:

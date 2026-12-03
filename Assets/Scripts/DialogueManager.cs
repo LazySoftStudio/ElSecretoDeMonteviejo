@@ -69,32 +69,59 @@ public class DialogueManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if ((Input.GetKeyDown(KeyCode.Space) || avanzarDialogo) && ct != null)
+        // Consumimos la pulsación del botón nada más empezar
+        bool botonPulsado = avanzarDialogo;
+        avanzarDialogo = false;
+
+        if (Input.GetKeyDown(KeyCode.Escape))
         {
-            if (textComponet.text == lines[index])
-            {
-                NextLine();
-            }
-            else
-            {
-                StopAllCoroutines();
-                textComponet.text = lines[index];
-            }
-            avanzarDialogo = false;
-        }
-        if (Input.GetKeyDown(KeyCode.Escape) || avanzarDialogo)
-        {
-            avanzarDialogo = false;
-            padre1.SetActive(false);
-            padre2.SetActive(false);
-            option1.SetActive(false);
-            option2.SetActive(false);
-            option3.SetActive(false);
-            option4.SetActive(false);  
-            itemsVisuals.SetActive(false);
-            ct = null;
+            CerrarDialogo();
+            return;
         }
 
+        if (!botonPulsado && !Input.GetKeyDown(KeyCode.Space)) return;
+
+        if (ct == null)
+        {
+            // No hay diálogo activo: el botón solo cierra lo que quede abierto
+            if (botonPulsado) CerrarDialogo();
+            return;
+        }
+
+        if (textComponet.text == lines[index])
+        {
+            NextLine();
+        }
+        else
+        {
+            StopAllCoroutines();
+            textComponet.text = lines[index];
+        }
+    }
+
+    private void CerrarDialogo()
+    {
+        StopAllCoroutines();
+        padre1.SetActive(false);
+        padre2.SetActive(false);
+        option1.SetActive(false);
+        option2.SetActive(false);
+        option3.SetActive(false);
+        option4.SetActive(false);
+        itemsVisuals.SetActive(false);
+        hayQDarItem = false;
+
+        // Si cierras a mitad de diálogo, hay que devolver el control al jugador
+        if (ct != null)
+        {
+            FirstPersonMovement fpm = player.GetComponent<FirstPersonMovement>();
+            if (fpm) fpm.lockMovement = false;
+            else player.GetComponent<InteriorMOvement>().lockMovement = false;
+
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+            ct = null;
+        }
     }
 
     private void StartDialogue()

@@ -16448,6 +16448,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f7501db000ccfb2498684f0b0a2e21ad, type: 2}
   - {fileID: 11400000, guid: d538c7a42321d3442b21df4c0a45367c, type: 2}
   - {fileID: 11400000, guid: daaf7603a2c2ff44cba1fdc4729e3589, type: 2}
+  - {fileID: 11400000, guid: b9a07136d4c58a24292595c40b89f729, type: 2}
   inventoryName:
   - Foto de Juan Fran
   - Paquete El Botijo
@@ -16473,6 +16474,7 @@ MonoBehaviour:
   - CartaAbierta
   - CartaCerrada
   - Paquete El Botijo
+  - Tortilla
   cursor: {fileID: 2800000, guid: 3aa2d3d387a1565419e31edeaf276143, type: 3}
 --- !u!4 &1549877607
 Transform:

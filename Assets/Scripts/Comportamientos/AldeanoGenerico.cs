@@ -26,6 +26,7 @@ public class AldeanoGenerico : MonoBehaviour
     public AccionActual accionActual = AccionActual.Ninguna;
     private bool estaEsperando = false;
     public GameObject pausa;
+    public bool pausar = false;
 
     [Header("Objeto en cabeza")]
     public SpriteRenderer objetoCabeza;
@@ -49,6 +50,7 @@ public class AldeanoGenerico : MonoBehaviour
     {
         if (objetoCabeza.sprite == null) { objetoCabeza.gameObject.SetActive(false); } else { objetoCabeza.gameObject.SetActive(true); }
         if (pausa.gameObject.activeInHierarchy) return;
+        if(pausar) return;
         if (accionActual != AccionActual.Ninguna && accionActual != AccionActual.Trabajar && !estaEsperando && HaLlegadoAlDestino())
         {
             StartCoroutine(EsperarYCompletarAccion());
@@ -111,7 +113,7 @@ public class AldeanoGenerico : MonoBehaviour
 
     public void IrADescansar()
     {
-        if (!estaEsperando)
+        if (!estaEsperando || !pausar || !pausa.gameObject.activeInHierarchy)
         {
             objetoCabeza.sprite = descansar;
             destinoActual = mundo.GetLugarDescanso(transform.position); 
@@ -122,7 +124,7 @@ public class AldeanoGenerico : MonoBehaviour
 
     public void IrAComer()
     {
-        if (!estaEsperando)
+        if (!estaEsperando || !pausar || !pausa.gameObject.activeInHierarchy)
         {
             objetoCabeza.sprite = comer;
             agente.SetDestination(mundo.GetLugarComer(transform.position).position);
@@ -131,7 +133,7 @@ public class AldeanoGenerico : MonoBehaviour
     }
     public void IrABanio()
     {
-        if (!estaEsperando)
+        if (!estaEsperando || !pausar || !pausa.gameObject.activeInHierarchy)
         {
             objetoCabeza.sprite = banio;
             agente.SetDestination(mundo.GetLugarBaño(transform.position).position);
@@ -141,7 +143,7 @@ public class AldeanoGenerico : MonoBehaviour
 
     public float IncrementarCansancio()
     {
-        if (pausa.gameObject.activeInHierarchy || estaEsperando) return cansancio;
+        if (pausar || pausa.gameObject.activeInHierarchy || estaEsperando) return cansancio;
         cansancio += incremento;
         if (cansancio > 10f) cansancio = 10f;
         return cansancio;
@@ -149,14 +151,14 @@ public class AldeanoGenerico : MonoBehaviour
 
     public float IncrementarGanasComer()
     {
-        if (pausa.gameObject.activeInHierarchy || estaEsperando) return ganasComer;
+        if (pausar || pausa.gameObject.activeInHierarchy || estaEsperando) return ganasComer;
         ganasComer += incremento;
         if (ganasComer > 10f) ganasComer = 10f;
         return ganasComer;
     }
     public float IncrementarGanasBanio()
     {
-        if (pausa.gameObject.activeInHierarchy || estaEsperando) return ganasIrBanio;
+        if (pausar || pausa.gameObject.activeInHierarchy || estaEsperando) return ganasIrBanio;
         ganasIrBanio += incremento;
         if (ganasIrBanio > 10f) ganasIrBanio = 10f;
         return ganasIrBanio;

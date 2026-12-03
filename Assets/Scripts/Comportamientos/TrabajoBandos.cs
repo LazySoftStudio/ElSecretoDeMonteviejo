@@ -1,5 +1,7 @@
+using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
 using UnityEngine.AI;
+using static UnityEditor.ShaderData;
 
 public class TrabajoBandos : MonoBehaviour
 {
@@ -27,6 +29,7 @@ public class TrabajoBandos : MonoBehaviour
     }
     public void Pasear()
     {
+        if(aldeanoGen.pausar || aldeanoGen.pausa.gameObject.activeInHierarchy) return;
         aldeanoGen.objetoCabeza.sprite = trabajo;
         aldeanoGen.accionActual = AldeanoGenerico.AccionActual.Trabajar;
         Debug.Log(this.name + ": Me voy a pasear");
