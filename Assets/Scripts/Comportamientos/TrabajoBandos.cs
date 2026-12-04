@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.AI;
 using static UnityEditor.ShaderData;
 
-public class TrabajoBandos : MonoBehaviour
+public class TrabajoBandos : MonoBehaviour, ITrabajo
 {
     private NavMeshAgent agente;
 
@@ -63,5 +63,10 @@ public class TrabajoBandos : MonoBehaviour
             return true;
         }
         return false;
+    }
+
+    public void Trabajar()
+    {
+        Pasear();
     }
 }

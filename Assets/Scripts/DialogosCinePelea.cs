@@ -35,6 +35,8 @@ public class DialogosCinePelea : MonoBehaviour
         punto = p;
         indice = 0;
         panel.SetActive(true);
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
         MostrarLinea();
     }
 
@@ -84,6 +86,8 @@ public class DialogosCinePelea : MonoBehaviour
     {
         punto = null;
         panel.SetActive(false);
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
         cine.ContinuarTrasDialogo();
     }
 }
