@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Mateo
-    dialogueLine: "!Mi paloooo\xA1 No encuentro mi palo, ay\xFAdame a encontrarlo,
+    dialogueLine: "\xA1Mi paloooo! No encuentro mi palo, ay\xFAdame a encontrarlo,
       por favor."
     eventType: 0
     optionalParameter: 

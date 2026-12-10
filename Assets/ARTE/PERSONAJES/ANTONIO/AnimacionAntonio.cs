@@ -59,6 +59,10 @@ public class AnimacionAntonio : MonoBehaviour
         }
         fpm.moveSpeed = Mathf.MoveTowards(fpm.moveSpeed, velocidadObjetivo, 10f * Time.deltaTime);
 
+        AnimatorStateInfo estado = animador.GetCurrentAnimatorStateInfo(0);
+        bool haciendoGesto = animador.IsInTransition(0) || estado.IsName("Sentarse") || estado.IsName("Saludar") || estado.IsName("Voltereta") || estado.IsName("Victoria");
+        if (haciendoGesto || fpm.lockMovement) return;
+
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
             animador.SetTrigger("Sentarse");
@@ -74,10 +78,6 @@ public class AnimacionAntonio : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Alpha4))
         {
             animador.SetTrigger("Victoria");
-        }
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            animador.SetTrigger("Interactuar");
         }
 
     }

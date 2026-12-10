@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Antonio
-    dialogueLine: Mira esta tortilla, debe deser de Eugenia. Me la voy a comer.
+    dialogueLine: Mira esta tortilla, debe de ser de Eugenia. Me la voy a comer.
     eventType: 2
     optionalParameter: 
     options: []

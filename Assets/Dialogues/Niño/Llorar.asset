@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Mateo
-    dialogueLine: "!Buaaaaaaa\xA1 !Buaaaaaaa\xA1 (llora)"
+    dialogueLine: "\xA1Buaaaaaaa! \xA1Buaaaaaaa! (llora)"
     eventType: 0
     optionalParameter: 
     options:

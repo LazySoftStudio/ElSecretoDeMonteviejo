@@ -21,6 +21,7 @@ public class DatosPartida
     //animacion inicial
     public bool animacionInicial = false;
     public bool animacionBosque = false;
+    public bool cinematicaPelea = false;
     public float horaDia = 10;
     public int archivosGuardados = 0;
     public bool reposicionarEnBosque = true;

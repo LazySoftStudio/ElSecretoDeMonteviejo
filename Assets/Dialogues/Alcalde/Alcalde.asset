@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Arsenio
-    dialogueLine: Tu eres mi nuevo ciudadano por lo que veo, soy el alcalde de Monteviejo.
-      Bienvenido.
+    dialogueLine: "T\xFA eres mi nuevo ciudadano por lo que veo, soy el alcalde de Monteviejo.
+      Bienvenido."
     eventType: 0
     optionalParameter: 
     options: []

@@ -99,6 +99,20 @@ public class SavePartida : MonoBehaviour
         PlayerPrefs.SetString(llave, json);
         PlayerPrefs.Save();
     }
+
+    public void CinematicaPeleaHecha(int escena)
+    {
+        actual.cinematicaPelea = true;
+        actual.sceneNumber = escena;
+        string json = JsonUtility.ToJson(actual);
+        PlayerPrefs.SetString(llave, json);
+        PlayerPrefs.Save();
+    }
+
+    public bool CinematicaPeleaVista()
+    {
+        return actual != null && actual.cinematicaPelea;
+    }
     public bool ExisteGuardado(string key) => PlayerPrefs.HasKey(key);
 
     public void Borrar(string key)

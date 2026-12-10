@@ -18766,6 +18766,8 @@ MonoBehaviour:
   antonio: {fileID: 1729808085}
   pausa: {fileID: 795290383}
   ajustes: {fileID: 694292107}
+  controles: {fileID: 345170123}
+  archivos: {fileID: 0}
 --- !u!114 &1146974486
 MonoBehaviour:
   m_ObjectHideFlags: 0

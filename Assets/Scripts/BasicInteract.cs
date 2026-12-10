@@ -9,9 +9,16 @@ public class BasicInteract : MonoBehaviour
     private Outline r;
     public GameObject interactObj;
     private float counter = 0;
+    private Animator animator;
+
+    void Start()
+    {
+        animator = GetComponent<Animator>();
+    }
 
     void Update()
     {
+        if (Time.timeScale == 0) return;
         if (counter > 0)
         {
             counter-= Time.deltaTime;   
@@ -27,6 +34,8 @@ public class BasicInteract : MonoBehaviour
         {
             if (col.TryGetComponent(out IInteractive i))
             {
+                if (!SeVe(col)) continue;
+
                 float d = Vector3.Distance(transform.position, col.transform.position);
 
                 if (d < bestDist)
@@ -59,6 +68,7 @@ public class BasicInteract : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.E) || Input.GetButton("Interact"))
             {
                 counter = 1.0f;
+                if (animator) animator.SetTrigger("Interactuar");
                 current.Interact();
                 interactObj.SetActive(false);
                 if (current.GetDialogue() != null && DialogueManager.Instance.ct == null)
@@ -86,6 +96,18 @@ public class BasicInteract : MonoBehaviour
         }
         current = null;
         r = null;
+    }
+
+    private bool SeVe(Collider col)
+    {
+        Vector3 origen = transform.position + Vector3.up;
+        if (Physics.Linecast(origen, col.bounds.center, out RaycastHit hit, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
+        {
+            if (hit.collider == col || hit.transform.IsChildOf(col.transform)) return true;
+            Vector3 borde = col.ClosestPointOnBounds(origen);
+            return hit.distance >= Vector3.Distance(origen, borde) - 0.1f;
+        }
+        return true;
     }
 
     

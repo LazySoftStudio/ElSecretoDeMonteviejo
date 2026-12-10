@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Eugenia
-    dialogueLine: "Buenos d\xEDas, majo, por lo que veo eres nuevo, Me llamo Eugenia
+    dialogueLine: "Buenos d\xEDas, majo, por lo que veo eres nuevo. Me llamo Eugenia
       y soy tu vecina de al lado."
     eventType: 0
     optionalParameter: 

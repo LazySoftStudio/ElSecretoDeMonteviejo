@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Gustavo
-    dialogueLine: "\xBFQue va tomar el se\xF1orito?"
+    dialogueLine: "\xBFQu\xE9 va a tomar el se\xF1orito?"
     eventType: 0
     optionalParameter: 
     options:

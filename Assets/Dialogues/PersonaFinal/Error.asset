@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: ???
-    dialogueLine: "Lo siento pero no tienes a\xFAn los objetos correctos. No estas
+    dialogueLine: "Lo siento pero no tienes a\xFAn los objetos correctos. No est\xE1s
       preparado para conocer la verdad."
     eventType: 0
     optionalParameter: 

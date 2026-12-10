@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Basilio
-    dialogueLine: "\xBFQue te apetece comer?"
+    dialogueLine: "\xBFQu\xE9 te apetece comer?"
     eventType: 0
     optionalParameter: 
     options:

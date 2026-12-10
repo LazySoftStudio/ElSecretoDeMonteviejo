@@ -21,7 +21,7 @@ MonoBehaviour:
     options: []
     itemsToGive: []
   - speakerName: Eugenia
-    dialogueLine: "Uuuuuuh, cerebro privilegiado. Ma\xF1ana pasate por casa que te
+    dialogueLine: "Uuuuuuh, cerebro privilegiado. Ma\xF1ana p\xE1sate por casa que te
       voy a preparar una tortillica que te vas a chupar los dedos, ya lo ver\xE1s.\r\n\r"
     eventType: 0
     optionalParameter: 

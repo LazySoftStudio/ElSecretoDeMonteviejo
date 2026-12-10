@@ -21,6 +21,7 @@ public class ArchivoInteract : MonoBehaviour, IInteractive
         InteriorMOvement player = GameObject.FindWithTag("Player").GetComponent<InteriorMOvement>();
         player.lockMovement = true;
         panelArchivos.SetActive(true);
+        ui.archivos = panelArchivos;
         Time.timeScale = 0;//para juego
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;

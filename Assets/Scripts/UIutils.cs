@@ -1,5 +1,6 @@
 using HeyHeyThere.SceneTransitionsFree;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 
 public class UIutils : MonoBehaviour
@@ -9,6 +10,8 @@ public class UIutils : MonoBehaviour
     public GameObject antonio;
     public GameObject pausa;
     public GameObject ajustes;
+    public GameObject controles;
+    public GameObject archivos;
     public void ChangeScene(int sceneIndex) 
     {
         SceneTransition.ChangeScene(sceneIndex, "diamonds");//uso del asset
@@ -31,10 +34,14 @@ public class UIutils : MonoBehaviour
         }
         else 
         {
-            if (fps) fps.lockMovement = false;
-            if (!antonio.GetComponent<FirstPersonMovement>()) antonio.GetComponent<InteriorMOvement>().lockMovement = false;
-            Cursor.lockState = CursorLockMode.Locked;
-            Cursor.visible = false;
+            bool hablando = EnDialogo();
+            if (fps) fps.lockMovement = hablando;
+            if (!antonio.GetComponent<FirstPersonMovement>()) antonio.GetComponent<InteriorMOvement>().lockMovement = hablando;
+            if (!hablando)
+            {
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+            }
             Time.timeScale = 1f;
         }
     }
@@ -60,12 +67,26 @@ public class UIutils : MonoBehaviour
             {
                 return;
             }
+            if (archivos && archivos.activeSelf)
+            {
+                archivos.SetActive(false);
+                if (Input.GetKeyDown(KeyCode.Q))
+                {
+                    inventario.SetActive(true);
+                }
+                else
+                {
+                    pausa.SetActive(true);
+                }
+                return;
+            }
 
             FirstPersonMovement fps = antonio.GetComponent<FirstPersonMovement>();
             if (Time.timeScale == 0)
             {
-                if(fps) fps.lockMovement = false;
-                if (!fps) antonio.GetComponent<InteriorMOvement>().lockMovement = false;
+                bool hablando = EnDialogo();
+                if(fps) fps.lockMovement = hablando;
+                if (!fps) antonio.GetComponent<InteriorMOvement>().lockMovement = hablando;
                 if (Input.GetKeyDown(KeyCode.Q))
                 {
                     inventario.SetActive(false);
@@ -74,9 +95,11 @@ public class UIutils : MonoBehaviour
                 {
                     pausa.SetActive(false);
                     ajustes.SetActive(false);
+                    if (controles) controles.SetActive(false);
                 }
-                Cursor.lockState = CursorLockMode.Locked;
-                Cursor.visible = false;
+                if (EventSystem.current) EventSystem.current.SetSelectedGameObject(null);
+                Cursor.lockState = hablando ? CursorLockMode.None : CursorLockMode.Locked;
+                Cursor.visible = hablando;
                 Time.timeScale = 1f;
             }
             else
@@ -97,6 +120,11 @@ public class UIutils : MonoBehaviour
             }
             
         }
+    }
+
+    private bool EnDialogo()
+    {
+        return DialogueManager.Instance != null && DialogueManager.Instance.ct != null;
     }
 
 }

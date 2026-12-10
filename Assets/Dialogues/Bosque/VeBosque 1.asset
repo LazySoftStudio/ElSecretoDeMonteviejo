@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Aldeano
-    dialogueLine: "El bosque es muy binoto en esta \xE9poca del a\xF1o, no crees
+    dialogueLine: "El bosque es muy bonito en esta \xE9poca del a\xF1o, \xBFno crees
       majo?"
     eventType: 0
     optionalParameter: 

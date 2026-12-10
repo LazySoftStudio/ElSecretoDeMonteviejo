@@ -20,6 +20,6 @@ MonoBehaviour:
     options:
     - optionText: "No, con jam\xF3n"
       nextDialogue: {fileID: 0}
-    - optionText: Si, con pan
+    - optionText: "S\xED, con pan"
       nextDialogue: {fileID: 0}
     itemsToGive: []

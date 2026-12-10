@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Gustavo
-    dialogueLine: "Te han dejado una carta Antonio, no se de quien es. La encontr\xE9
-      el otro dia en la barra."
+    dialogueLine: "Te han dejado una carta Antonio, no s\xE9 de qui\xE9n es. La encontr\xE9
+      el otro d\xEDa en la barra."
     eventType: 2
     optionalParameter: 
     options: []

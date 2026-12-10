@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Aldeano
-    dialogueLine: "Dice la leyenda que cada \xE1rbol del bosque es una alma en busca
+    dialogueLine: "Dice la leyenda que cada \xE1rbol del bosque es un alma en busca
       de paz."
     eventType: 0
     optionalParameter: 

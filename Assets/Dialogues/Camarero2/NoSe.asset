@@ -18,6 +18,6 @@ MonoBehaviour:
     eventType: 0
     optionalParameter: 
     options:
-    - optionText: Si
+    - optionText: "S\xED"
       nextDialogue: {fileID: 11400000, guid: 6ace9f2f02f8c4e499132410f22387d9, type: 2}
     itemsToGive: []

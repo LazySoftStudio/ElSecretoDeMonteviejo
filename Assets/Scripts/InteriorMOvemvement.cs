@@ -13,6 +13,9 @@ public class InteriorMOvement : MonoBehaviour
     public bool lockMovement = false;
     private float verticalVelocity;
     [SerializeField] private bool restaurarValores = false;
+    private float caidaMaxima = 50f;
+    private Vector3 posInicial;
+    private Quaternion rotInicial;
     private float prevSpeed;
     public AudioClip andarSound;
     public AudioClip runSound;
@@ -35,6 +38,8 @@ public class InteriorMOvement : MonoBehaviour
             //transform.position = DataRestorerer.Singleton.GetLastPos();
             //transform.rotation = DataRestorerer.Singleton.GetLastRotation();
         }
+        posInicial = transform.position;
+        rotInicial = transform.rotation;
     }
 
 
@@ -42,6 +47,12 @@ public class InteriorMOvement : MonoBehaviour
     {
         if (lockMovement)
         {
+            return;
+        }
+        if (transform.position.y < posInicial.y - caidaMaxima)
+        {
+            Teletransportar(posInicial, rotInicial);
+            verticalVelocity = 0;
             return;
         }
         float horizontal = Input.GetAxisRaw("Horizontal");

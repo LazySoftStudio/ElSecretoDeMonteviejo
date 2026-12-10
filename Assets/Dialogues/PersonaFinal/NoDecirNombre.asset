@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: ???
-    dialogueLine: "Entonces vuelve m\xE1s tarde cu\xE1ndo tengas m\xE1s informaci\xF3n"
+    dialogueLine: "Entonces vuelve m\xE1s tarde cuando tengas m\xE1s informaci\xF3n"
     eventType: 0
     optionalParameter: 
     options: []

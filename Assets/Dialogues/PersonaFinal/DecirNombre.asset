@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: ???
-    dialogueLine: Genial, dime como se llama
+    dialogueLine: "Genial, dime c\xF3mo se llama"
     eventType: 0
     optionalParameter: 
     options: []

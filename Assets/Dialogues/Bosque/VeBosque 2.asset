@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Aldeano
-    dialogueLine: "Tu eres el nuevo, encantado. Este pueblo es peque\xF1o pero el
+    dialogueLine: "T\xFA eres el nuevo, encantado. Este pueblo es peque\xF1o pero el
       bosque es muy grande."
     eventType: 0
     optionalParameter: 

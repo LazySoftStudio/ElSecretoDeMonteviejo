@@ -13283,6 +13283,8 @@ MonoBehaviour:
   antonio: {fileID: 549285576}
   pausa: {fileID: 847641160}
   ajustes: {fileID: 96836807}
+  controles: {fileID: 2021228500}
+  archivos: {fileID: 0}
 --- !u!82 &363744738
 AudioSource:
   m_ObjectHideFlags: 0
@@ -22608,6 +22610,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 808ad2c833bb18f4899435dc11ad3b1f, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!114 &529994993
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34190,6 +34193,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 66cb1865af69a0548a150b50cf534845, type: 2}
+  despuesPelea: {fileID: 11400000, guid: 26bcba2dfa224e2eb79be15387515b57, type: 2}
 --- !u!114 &963039795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56215,6 +56219,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 5f058216e02978849b52cf9103979a1e, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!114 &1568896484
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60571,6 +60576,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 808ad2c833bb18f4899435dc11ad3b1f, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!114 &1694821776
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66291,6 +66297,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 808ad2c833bb18f4899435dc11ad3b1f, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!114 &1892557629
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67926,6 +67933,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 7b76d80c350edc140adf4f649f7a012f, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!114 &1931447458
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73457,6 +73465,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 808ad2c833bb18f4899435dc11ad3b1f, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!114 &2081957146
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75088,6 +75097,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 6ace9f2f02f8c4e499132410f22387d9, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!1001 &2135772463
 PrefabInstance:
   m_ObjectHideFlags: 0

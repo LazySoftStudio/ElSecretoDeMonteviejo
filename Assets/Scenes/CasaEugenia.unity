@@ -713,6 +713,8 @@ MonoBehaviour:
   antonio: {fileID: 1594835591}
   pausa: {fileID: 1879309987}
   ajustes: {fileID: 1194642505}
+  controles: {fileID: 799131375}
+  archivos: {fileID: 0}
 --- !u!114 &90896797
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2681,6 +2683,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 8fd7e8bf61aec9e4880ad4bf2c2921fc, type: 2}
+  despuesPelea: {fileID: 0}
 --- !u!114 &270659175
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -221,6 +221,7 @@ public class CinePelea : MonoBehaviour
     {
         if (terminada) return;
         terminada = true;
+        if (SavePartida.Singleton != null) SavePartida.Singleton.CinematicaPeleaHecha(escenaAlTerminar);
         enDialogo = false;
         animator.speed = 0f;
         AudioListener.pause = false;

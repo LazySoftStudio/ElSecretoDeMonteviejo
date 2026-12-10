@@ -73,11 +73,7 @@ public class DialogueManager : MonoBehaviour
         bool botonPulsado = avanzarDialogo;
         avanzarDialogo = false;
 
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            CerrarDialogo();
-            return;
-        }
+        if (Time.timeScale == 0) return;
 
         if (!botonPulsado && !Input.GetKeyDown(KeyCode.Space)) return;
 

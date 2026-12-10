@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Francisca
-    dialogueLine: "Ya has conicido a mi marido Arsenio, te habr\xE1s dado cuenta
+    dialogueLine: "Ya has conocido a mi marido Arsenio, te habr\xE1s dado cuenta
       de lo guapo que es. Puede que por eso le nombraran alcalde."
     eventType: 0
     optionalParameter: 

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   converationLines:
   - speakerName: Mateo
-    dialogueLine: "!Mi paloooo\xA1 Lo encontraste, muchas gracias."
+    dialogueLine: "\xA1Mi paloooo! Lo encontraste, muchas gracias."
     eventType: 0
     optionalParameter: 
     options: []
