@@ -35,6 +35,24 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/CinematicaPelea.unity
     guid: 684e28656ea002f43b02f60c85870225
+  - enabled: 1
+    path: Assets/Scenes/Iglesia.unity
+    guid: 89f30d7d3bcca2542abf04046f1fcc11
+  - enabled: 1
+    path: Assets/Scenes/CasaAntonio.unity
+    guid: 47fffc16d429b0f4a853c5e8a62daa85
+  - enabled: 1
+    path: Assets/Scenes/Bar1.unity
+    guid: e0b6700b0f98cac46adf84e16331d266
+  - enabled: 1
+    path: Assets/Scenes/Bar2.unity
+    guid: 2b18cecf4e40a2149bfcd830988accc3
+  - enabled: 1
+    path: Assets/Scenes/Colegio.unity
+    guid: 9717a55f122686a4c86549f8a162f91e
+  - enabled: 1
+    path: Assets/Scenes/Comercio.unity
+    guid: be1f1634e4025874781d82a7a886e9a6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
