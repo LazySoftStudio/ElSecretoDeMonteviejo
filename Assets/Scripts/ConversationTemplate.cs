@@ -7,7 +7,8 @@ public enum DialogueEventType
 {
     None, 
     ChangeScene, 
-    GiveItem
+    GiveItem,
+    CallFunction
 }
 [System.Serializable]
 public struct Option

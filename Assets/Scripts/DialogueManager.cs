@@ -69,6 +69,15 @@ public class DialogueManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+        // Si el jugador está escribiendo en un InputField, ignorar teclas del diálogo
+        if (EventSystem.current != null &&
+       EventSystem.current.currentSelectedGameObject != null &&
+       EventSystem.current.currentSelectedGameObject.GetComponent<TMP_InputField>() != null)
+        {
+            return;
+        }
+
         // Consumimos la pulsación del botón nada más empezar
         bool botonPulsado = avanzarDialogo;
         avanzarDialogo = false;
@@ -255,6 +264,28 @@ public class DialogueManager : MonoBehaviour
                 GameObject player = GameObject.FindWithTag("Player");
                 SavePartida.Singleton.Guardar(player.transform.position, player.transform.rotation, 8);
                 SceneTransition.ChangeScene(sceneName, "diamonds");
+            }
+
+            if (ct.converationLines[index].eventType == DialogueEventType.CallFunction)
+            {
+                string param = ct.converationLines[index].optionalParameter.Trim();
+                string[] datos = param.Split(','); // Separa por la coma para diferenciar entre el nombre del objeto y el nombre de la función
+
+                if (datos.Length == 2)
+                {
+                    string nombreObjeto = datos[0].Trim();
+                    string nombreFuncion = datos[1].Trim();
+
+                    GameObject objetivo = GameObject.FindGameObjectWithTag(nombreObjeto);
+                    if (objetivo != null)
+                    {
+                        objetivo.SendMessage(nombreFuncion, SendMessageOptions.DontRequireReceiver);
+                    }
+                    else
+                    {
+                        Debug.LogWarning("No se encontró el objeto: " + nombreObjeto);
+                    }
+                }
             }
             ct = null;
         }

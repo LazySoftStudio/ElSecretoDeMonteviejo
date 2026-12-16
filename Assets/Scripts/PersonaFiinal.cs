@@ -11,7 +11,8 @@ public class PersonaFiinal : MonoBehaviour, IInteractive
     [Header("Dialogos")]
     [SerializeField] private ConversationTemplate conversacionInical;
     [SerializeField] private ConversationTemplate acierto;
-    [SerializeField] private ConversationTemplate error;
+    [SerializeField] private ConversationTemplate errorNombre;
+    [SerializeField] private ConversationTemplate errorObjeto;
 
     [Header("Input")]
     [SerializeField] private GameObject panelInputNombre;
@@ -50,49 +51,66 @@ public class PersonaFiinal : MonoBehaviour, IInteractive
 
     public void PanelInput()
     {
+        BloquearJugador(true);
         panelInputNombre.SetActive(true);
         inputNombre.text = "";
         inputNombre.ActivateInputField();
 
+        Invoke(nameof(LiberarCursor), 0.05f);
+    }
+
+    private void LiberarCursor()
+    {
         Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true; 
+        Cursor.visible = true;
     }
 
     public void ComprobarRespuesta()
     {
-        string nombreEscrito = inputNombre.text.Trim();
+        string nombreEscrito = inputNombre.text.Trim().ToLower(); // Convertir a minúsculas para evitar fallos con mayúsculas
         panelInputNombre.SetActive(false);
 
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-
-        if (nombreEscrito.Contains("uan") && nombreEscrito.Contains("ran")) // Juan Fran reducido a lo simple (pueden escribir juanfran, Juanfran, Juan Francisco...)
+        if (nombreEscrito.Contains("juan") && nombreEscrito.Contains("fran")) // lo básico para saber que es juan fran
         {
             bool todoBien = true;
-            foreach (string item in itemsToCheck)
+            foreach (string item in itemsToCheck) // comprobar que tiene los objetos necesarios
             {
                 if (!Inventory.Singleton.HasItem(item)) { todoBien = false; break; }
             }
-            var lineas = runtime.converationLines;
-            lineas.AddRange(todoBien ? acierto.converationLines : error.converationLines);
+            DialogueManager.Instance.DecirDialogo(todoBien ? acierto : errorObjeto);
         }
-        else
+        else // si el nombre no es correcto avisar
         {
-            esperandoNombre = true; 
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+            esperandoNombre = true;
+            DialogueManager.Instance.DecirDialogo(errorNombre);
+            BloquearJugador(false); 
         }
+    }
+
+    private void BloquearJugador(bool bloquear)
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        if (player == null) return;
+
+        FirstPersonMovement fpm = player.GetComponent<FirstPersonMovement>();
+        if (fpm != null) fpm.lockMovement = bloquear;
+        else if (player.GetComponent<InteriorMOvement>() != null)
+            player.GetComponent<InteriorMOvement>().lockMovement = bloquear;
     }
 
 
     public void Interact() { }
     public void OnExit() 
     {
-        Debug.Log("OnExit"); 
-        if (esperandoNombre)
-        {
-            Debug.Log("OnExit2222");
-            esperandoNombre = false;
-            PanelInput();
-        }
+        //Debug.Log("OnExit"); 
+        //if (esperandoNombre)
+        //{
+        //    Debug.Log("OnExit2222");
+        //    esperandoNombre = false;
+        //    PanelInput();
+        //}
 
         /*
         bool todoBien = true;

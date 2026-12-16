@@ -15,7 +15,7 @@ MonoBehaviour:
   converationLines:
   - speakerName: ???
     dialogueLine: "Genial, dime c\xF3mo se llama"
-    eventType: 0
-    optionalParameter: 
+    eventType: 3
+    optionalParameter: "Se\xF1orMisterioso,PanelInput"
     options: []
     itemsToGive: []

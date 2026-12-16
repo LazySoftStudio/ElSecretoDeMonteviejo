@@ -3771,7 +3771,8 @@ MonoBehaviour:
   - Mechero JF+E
   conversacionInical: {fileID: 11400000, guid: d943743440c8ba64ab5f9a5ba99d9c65, type: 2}
   acierto: {fileID: 11400000, guid: e30d70c60ff40274db6d902e95f130b6, type: 2}
-  error: {fileID: 11400000, guid: 272e170be40deb047b9b12e6fbb36eb7, type: 2}
+  errorNombre: {fileID: 11400000, guid: 6d7cf1aeaefc2a14d9346caf8dd69213, type: 2}
+  errorObjeto: {fileID: 11400000, guid: 272e170be40deb047b9b12e6fbb36eb7, type: 2}
   panelInputNombre: {fileID: 1091187815}
   inputNombre: {fileID: 1423221213}
 --- !u!114 &113110432
@@ -76179,6 +76180,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1316326934105910713, guid: 9a6ce6cb02f8d3d42bc8c0a2fd836dd4, type: 3}
+      propertyPath: m_TagString
+      value: "Se\xF1orMisterioso"
+      objectReference: {fileID: 0}
     - target: {fileID: 1401807549889337452, guid: 9a6ce6cb02f8d3d42bc8c0a2fd836dd4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -125.783
@@ -76276,7 +76281,8 @@ MonoBehaviour:
   itemsToCheck: []
   conversacionInical: {fileID: 0}
   acierto: {fileID: 0}
-  error: {fileID: 0}
+  errorNombre: {fileID: 0}
+  errorObjeto: {fileID: 0}
   panelInputNombre: {fileID: 0}
   inputNombre: {fileID: 0}
 --- !u!114 &6751767684556650858
