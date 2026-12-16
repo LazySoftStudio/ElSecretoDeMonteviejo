@@ -1215,9 +1215,9 @@ MonoBehaviour:
   checkUpdate: 1
   inventario: {fileID: 2036898091}
   antonio: {fileID: 1594835591}
-  pausa: {fileID: 0}
+  pausa: {fileID: 2029253121}
   ajustes: {fileID: 1194642505}
-  controles: {fileID: 0}
+  controles: {fileID: 1256898545}
   archivos: {fileID: 0}
 --- !u!114 &90896797
 MonoBehaviour:
@@ -7771,18 +7771,6 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 90896796}
-        m_TargetAssemblyTypeName: UIutils, Assembly-CSharp
-        m_MethodName: OpenCloseOverlay
-        m_Mode: 2
-        m_Arguments:
-          m_ObjectArgument: {fileID: 2029253121}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 90896796}
         m_TargetAssemblyTypeName: UIutils, Assembly-CSharp
         m_MethodName: OpenCloseOverlay
@@ -24253,7 +24241,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 90896796}
         m_TargetAssemblyTypeName: UIutils, Assembly-CSharp
-        m_MethodName: OpenCloseOverlay
+        m_MethodName: OpenCloseOverlayAndMouse
         m_Mode: 2
         m_Arguments:
           m_ObjectArgument: {fileID: 2029253121}
