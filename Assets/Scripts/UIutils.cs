@@ -59,7 +59,7 @@ public class UIutils : MonoBehaviour
         if (!checkUpdate) return;
         if (Input.GetKeyDown(KeyCode.Q) || Input.GetKeyDown(KeyCode.Escape))
         {
-            if (Input.GetKeyDown(KeyCode.Q) && pausa.active)
+            if (Input.GetKeyDown(KeyCode.Q) && (pausa.active || PersonaFiinal.escribiendo))
             {
                 return;
             }
@@ -124,6 +124,7 @@ public class UIutils : MonoBehaviour
 
     private bool EnDialogo()
     {
+        if (PersonaFiinal.escribiendo) return true;
         return DialogueManager.Instance != null && DialogueManager.Instance.ct != null;
     }
 

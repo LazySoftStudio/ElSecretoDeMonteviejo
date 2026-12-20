@@ -1,7 +1,6 @@
 using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
 using UnityEngine.AI;
-using static UnityEditor.ShaderData;
 
 public class TrabajoBandos : MonoBehaviour, ITrabajo
 {

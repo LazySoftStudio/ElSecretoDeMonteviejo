@@ -12,7 +12,6 @@ public class InteriorMOvement : MonoBehaviour
     [SerializeField] private float gravity = -9.81f;
     public bool lockMovement = false;
     private float verticalVelocity;
-    [SerializeField] private bool restaurarValores = false;
     private float caidaMaxima = 50f;
     private Vector3 posInicial;
     private Quaternion rotInicial;
@@ -29,14 +28,11 @@ public class InteriorMOvement : MonoBehaviour
         Cursor.visible = false;
         audioSource = GetComponent<AudioSource>();
 
-        //restaura la posicion anterior
-        if (restaurarValores)
+        //restaura la posicion si se guardo dentro
+        if (SavePartida.Singleton != null)
         {
             DatosPartida datos = SavePartida.Singleton.Cargar(SavePartida.Singleton.GetKey());
-            if (datos == null) datos = new DatosPartida();
-            Teletransportar(datos.posicion, datos.rotacion);
-            //transform.position = DataRestorerer.Singleton.GetLastPos();
-            //transform.rotation = DataRestorerer.Singleton.GetLastRotation();
+            if (datos != null && datos.restaurarCasa) Teletransportar(datos.posicionCasa, datos.rotacionCasa);
         }
         posInicial = transform.position;
         rotInicial = transform.rotation;
@@ -47,6 +43,12 @@ public class InteriorMOvement : MonoBehaviour
     {
         if (lockMovement)
         {
+            if (audioSource.clip != null)
+            {
+                audioSource.Stop();
+                audioSource.pitch = 1f;
+                audioSource.clip = null;
+            }
             return;
         }
         if (transform.position.y < posInicial.y - caidaMaxima)

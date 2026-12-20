@@ -24,6 +24,11 @@ public class BasicInteract : MonoBehaviour
             counter-= Time.deltaTime;   
             return;
         }
+        if (Bloqueado())
+        {
+            interactObj.SetActive(false);
+            return;
+        }
         Collider[] hits = Physics.OverlapSphere(transform.position, dist);
 
         IInteractive closest = null;
@@ -96,6 +101,14 @@ public class BasicInteract : MonoBehaviour
         }
         current = null;
         r = null;
+    }
+
+    private bool Bloqueado()
+    {
+        FirstPersonMovement fpm = GetComponent<FirstPersonMovement>();
+        if (fpm) return fpm.lockMovement;
+        InteriorMOvement im = GetComponent<InteriorMOvement>();
+        return im && im.lockMovement;
     }
 
     private bool SeVe(Collider col)

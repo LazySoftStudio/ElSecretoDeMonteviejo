@@ -8,8 +8,7 @@ public class DarCarta : MonoBehaviour, IInteractive
     [SerializeField] private GameObject misterioso;
     public ConversationTemplate GetDialogue()
     {
-        DatosPartida datos = SavePartida.Singleton.Cargar(SavePartida.Singleton.GetKey());
-        if (datos.animacionBosque && !Inventory.Singleton.HasItem(itemToCheck))
+        if (SavePartida.Singleton.AnimacionBosqueVista() && !Inventory.Singleton.HasItem(itemToCheck))
         {
             misterioso.SetActive(true);
             return haPasado;   

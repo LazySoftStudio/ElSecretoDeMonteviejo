@@ -25,5 +25,7 @@ public class DatosPartida
     public float horaDia = 10;
     public int archivosGuardados = 0;
     public bool reposicionarEnBosque = true;
+    public bool restaurarCasa = false;
+    public List<string> entregados = new List<string>();
 
 }

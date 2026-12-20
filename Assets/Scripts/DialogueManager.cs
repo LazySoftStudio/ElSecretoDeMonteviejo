@@ -95,6 +95,7 @@ public class DialogueManager : MonoBehaviour
 
         if (textComponet.text == lines[index])
         {
+            if (opcionesActuales.Count > 0) return;
             NextLine();
         }
         else
@@ -262,8 +263,10 @@ public class DialogueManager : MonoBehaviour
                 string sceneName = ct.converationLines[index].optionalParameter.Trim();
                 ct = null;
                 GameObject player = GameObject.FindWithTag("Player");
-                SavePartida.Singleton.Guardar(player.transform.position, player.transform.rotation, 8);
+                int escena = sceneName == "CinematicaPelea" ? 9 : 8;
+                SavePartida.Singleton.Guardar(player.transform.position, player.transform.rotation, escena);
                 SceneTransition.ChangeScene(sceneName, "diamonds");
+                return;
             }
 
             if (ct.converationLines[index].eventType == DialogueEventType.CallFunction)

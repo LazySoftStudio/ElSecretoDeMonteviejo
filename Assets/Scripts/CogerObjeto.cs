@@ -7,7 +7,7 @@ public class CogerObjeto : MonoBehaviour, IInteractive
 
     private void Start()
     {
-        if (Inventory.Singleton.HasItem(itemName))
+        if (Inventory.Singleton.HasItem(itemName) || SavePartida.Singleton.EstaEntregado(itemName))
         {
             gameObject.SetActive(false);
         }

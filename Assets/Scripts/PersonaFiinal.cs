@@ -22,6 +22,7 @@ public class PersonaFiinal : MonoBehaviour, IInteractive
     private List<Line> lineasIniciales;
 
     private bool esperandoNombre = true; 
+    public static bool escribiendo = false;
 
     private void Awake()
     {
@@ -32,6 +33,7 @@ public class PersonaFiinal : MonoBehaviour, IInteractive
     private void OnDestroy()
     {
         if (runtime != null) Destroy(runtime);
+        escribiendo = false;
     }
 
     public ConversationTemplate GetDialogue()
@@ -52,6 +54,7 @@ public class PersonaFiinal : MonoBehaviour, IInteractive
     public void PanelInput()
     {
         BloquearJugador(true);
+        escribiendo = true;
         panelInputNombre.SetActive(true);
         inputNombre.text = "";
         inputNombre.ActivateInputField();
@@ -69,6 +72,7 @@ public class PersonaFiinal : MonoBehaviour, IInteractive
     {
         string nombreEscrito = inputNombre.text.Trim().ToLower(); // Convertir a minúsculas para evitar fallos con mayúsculas
         panelInputNombre.SetActive(false);
+        escribiendo = false;
 
         if (nombreEscrito.Contains("juan") && nombreEscrito.Contains("fran")) // lo básico para saber que es juan fran
         {
@@ -81,11 +85,8 @@ public class PersonaFiinal : MonoBehaviour, IInteractive
         }
         else // si el nombre no es correcto avisar
         {
-            Cursor.lockState = CursorLockMode.Locked;
-            Cursor.visible = false;
             esperandoNombre = true;
             DialogueManager.Instance.DecirDialogo(errorNombre);
-            BloquearJugador(false); 
         }
     }
 

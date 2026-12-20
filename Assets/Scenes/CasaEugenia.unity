@@ -2828,11 +2828,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 270659173}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb0d58a89c2c48d4f9d3c23e327b5bed, type: 3}
+  m_Script: {fileID: 11500000, guid: 6a9293d92fdcf854e9b66c1ab4fed66b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   ct: {fileID: 11400000, guid: 8fd7e8bf61aec9e4880ad4bf2c2921fc, type: 2}
-  despuesPelea: {fileID: 0}
+  itemName: Tortilla
 --- !u!114 &270659175
 MonoBehaviour:
   m_ObjectHideFlags: 0

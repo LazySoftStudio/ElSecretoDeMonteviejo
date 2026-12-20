@@ -15,8 +15,7 @@ public class BosqueInteract : MonoBehaviour
         }
         if (sceneIndex == -1)// estoy en el bosque y hago animacion
         {
-            DatosPartida datos = SavePartida.Singleton.Cargar(SavePartida.Singleton.GetKey());
-            if (!datos.animacionBosque)
+            if (!SavePartida.Singleton.AnimacionBosqueVista())
             {
                 gameObject.SetActive(true);
                 Cursor.lockState = CursorLockMode.None;

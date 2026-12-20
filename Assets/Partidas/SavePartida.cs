@@ -47,6 +47,7 @@ public class SavePartida : MonoBehaviour
         if (ciclo) actual.horaDia = ciclo.Hora;
         Debug.Log(actual.ultimoGuardado);
         actual.sceneNumber = scene;
+        actual.restaurarCasa = false;
         if (scene == 1)//voy al pueblo
         {
             actual.posicionCasa = pos;
@@ -69,6 +70,7 @@ public class SavePartida : MonoBehaviour
         CicloDiaNoche ciclo = GameObject.FindWithTag("DiaNoche").GetComponent<CicloDiaNoche>();
         if (ciclo) actual.horaDia = ciclo.Hora;
         actual.sceneNumber = scene;
+        actual.restaurarCasa = scene != 1;
         if (scene != 1)//voy al pueblo
         {
             actual.posicionCasa = pos;
@@ -95,9 +97,15 @@ public class SavePartida : MonoBehaviour
     public void AnimacionBosqueHecha()
     {
         actual.animacionBosque = true;
+        actual.restaurarCasa = false;
         string json = JsonUtility.ToJson(actual);
         PlayerPrefs.SetString(llave, json);
         PlayerPrefs.Save();
+    }
+
+    public bool AnimacionBosqueVista()
+    {
+        return actual != null && actual.animacionBosque;
     }
 
     public void CinematicaPeleaHecha(int escena)
@@ -138,6 +146,14 @@ public class SavePartida : MonoBehaviour
     public void SumarArchivo(int sum)
     {
         actual.archivosGuardados += sum;
+    }
+    public void Entregar(string objeto)
+    {
+        actual.entregados.Add(objeto);
+    }
+    public bool EstaEntregado(string objeto)
+    {
+        return actual != null && actual.entregados.Contains(objeto);
     }
     public int GetArchivosGuardados()
     {

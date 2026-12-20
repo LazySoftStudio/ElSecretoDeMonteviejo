@@ -19,7 +19,7 @@ public class AnimacionAntonio : MonoBehaviour
         float movimientoHorizontal = Input.GetAxis("Horizontal");
         float movimientoVertical = Input.GetAxis("Vertical");
 
-        bool moviendo = movimientoHorizontal != 0 || movimientoVertical != 0;
+        bool moviendo = !fpm.lockMovement && (movimientoHorizontal != 0 || movimientoVertical != 0);
 
         if (moviendo)
         {

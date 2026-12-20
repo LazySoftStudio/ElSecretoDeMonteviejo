@@ -19,5 +19,5 @@ MonoBehaviour:
     optionalParameter: 
     options:
     - optionText: Entendido
-      nextDialogue: {fileID: 11400000, guid: 317dcbfafdaf4d840b03bd7e650c53a0, type: 2}
+      nextDialogue: {fileID: 11400000, guid: ba12574b09f748643b9088f74932fb46, type: 2}
     itemsToGive: []
