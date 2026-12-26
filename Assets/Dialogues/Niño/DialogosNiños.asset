@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9097874760447595284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oSaltoNo"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Pues ma\xF1ana salto el doble!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-8992208530800193076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oPillar"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1A que no me pillas!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-8149116266185440183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oHolaJuego"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: A nada... bueno, a todo un poco.
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-7663311085104543070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Caba\xF1aEmbrujada"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "No te acerques a esa caba\xF1a. \xA1Est\xE1 embrujada!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-6459915050695139588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oMerienda"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: Hoy tengo pan con chocolate para merendar.
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-6256745529065105510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oSeHaCaido"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Buaaaaaaa! \xA1Me he ca\xEDdo! (llora)"
+    eventType: 0
+    optionalParameter: 
+    options:
+    - optionText: "\xBFEst\xE1s bien?"
+      nextDialogue: {fileID: -5801630122754207577}
+    - optionText: No ha sido nada
+      nextDialogue: {fileID: -5073680767654131422}
+    itemsToGive: []
+--- !u!114 &-5801630122754207577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oRodilla"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "Me duele la rodilla. \xA1Buaaaaaaa!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-5734859166241271584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oColumpio"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Luego me toca a m\xED el columpio!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-5073680767654131422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oNoEsNada"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1S\xED que ha sido! \xA1Buaaaaaaa!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-2122869925400775102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oHolaNombre"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: Mi madre dice que no hable con desconocidos.
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-1439658767266648184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oHola"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: Eh... hola.
+    eventType: 0
+    optionalParameter: 
+    options:
+    - optionText: "\xBFC\xF3mo te llamas?"
+      nextDialogue: {fileID: -2122869925400775102}
+    - optionText: "\xBFA qu\xE9 juegas?"
+      nextDialogue: {fileID: -8149116266185440183}
+    itemsToGive: []
+--- !u!114 &-818879186172079950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oJugarSi"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Bien! Pues t\xFA la llevas."
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &-255205718622456008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oJugar"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Hola! \xBFJuegas con nosotros?"
+    eventType: 0
+    optionalParameter: 
+    options:
+    - optionText: "\xA1Claro!"
+      nextDialogue: {fileID: -818879186172079950}
+    - optionText: Ahora no puedo
+      nextDialogue: {fileID: 4343940861608740593}
+    itemsToGive: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "DialogosNi\xF1os"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Hola!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &4343940861608740593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oJugarNo"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "Jo, los mayores nunca pod\xE9is jugar."
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &4893919993930597448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oSaltoSi"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Lo sab\xEDa!"
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &5219567703406687377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oSalto"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: "\xA1Mira qu\xE9 alto salto! \xBFA que soy el que m\xE1s salta?"
+    eventType: 0
+    optionalParameter: 
+    options:
+    - optionText: "El que m\xE1s"
+      nextDialogue: {fileID: 4893919993930597448}
+    - optionText: "Los he visto m\xE1s altos"
+      nextDialogue: {fileID: -9097874760447595284}
+    itemsToGive: []
+--- !u!114 &6523653775509972289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: "Ni\xF1oCanicas"
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: Tengo tres canicas, y una es de las buenas.
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
+--- !u!114 &7258649861836474868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a00e108c3c71c4a48818a163cac620ee, type: 3}
+  m_Name: EscuelaAbarrotada
+  m_EditorClassIdentifier: 
+  converationLines:
+  - speakerName: "Ni\xF1o"
+    dialogueLine: En clase estamos abarrotados.
+    eventType: 0
+    optionalParameter: 
+    options: []
+    itemsToGive: []
