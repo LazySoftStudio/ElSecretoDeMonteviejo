@@ -22,6 +22,8 @@ public class CicloDiaNoche : MonoBehaviour
     public AudioMixerSnapshot snapshotNoche;
     private bool esDeDia;
 
+    [SerializeField] private PerroBehaviurRunner perro;
+
     private float SolX;
 
     private void Start()
@@ -58,6 +60,9 @@ public class CicloDiaNoche : MonoBehaviour
         RotacionSol();
         MaterialCielo();
         ControlarMusica();
+
+        if (perro != null)
+            perro.EstablecerEsDeNoche(Hora >= FinAtardecer || Hora < InicioAmanecer);
     }
 
     void ControlarMusica()
