@@ -527,6 +527,9 @@ MonoBehaviour:
   antonio: {fileID: 0}
   pausa: {fileID: 211725945}
   ajustes: {fileID: 0}
+  controles: {fileID: 0}
+  archivos: {fileID: 0}
+  mapa: {fileID: 0}
 --- !u!114 &197683778
 MonoBehaviour:
   m_ObjectHideFlags: 0

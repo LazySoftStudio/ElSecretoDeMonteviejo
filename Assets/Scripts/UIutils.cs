@@ -12,6 +12,7 @@ public class UIutils : MonoBehaviour
     public GameObject ajustes;
     public GameObject controles;
     public GameObject archivos;
+    public GameObject mapa;
     public void ChangeScene(int sceneIndex) 
     {
         SceneTransition.ChangeScene(sceneIndex, "diamonds");//uso del asset
@@ -54,16 +55,44 @@ public class UIutils : MonoBehaviour
         ChangeScene(4);//seleccion de partidas
     }
 
+    private bool GetMapa()
+    {
+        if (mapa == null)
+        {
+            return false;
+        }
+        return mapa.activeInHierarchy;
+    }
+
     private void Update()
     {
         if (!checkUpdate) return;
+        if (Input.GetKeyDown(KeyCode.M) && !pausa.gameObject.activeInHierarchy && !inventario.gameObject.activeInHierarchy && !controles.gameObject.activeInHierarchy && !ajustes.gameObject.activeInHierarchy)
+        {
+            if (mapa == null) return;
+            if (mapa.gameObject.activeInHierarchy)
+            {
+                mapa.SetActive(false);
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+                Time.timeScale = 1f;
+            }
+            else
+            {
+                mapa.SetActive(true);
+                Cursor.lockState = CursorLockMode.None;
+                Cursor.visible = true;
+                Time.timeScale = 0f;
+            } 
+        }
+
         if (Input.GetKeyDown(KeyCode.Q) || Input.GetKeyDown(KeyCode.Escape))
         {
-            if (Input.GetKeyDown(KeyCode.Q) && (pausa.active || PersonaFiinal.escribiendo))
+            if (Input.GetKeyDown(KeyCode.Q) && (pausa.active || PersonaFiinal.escribiendo || GetMapa()))
             {
                 return;
             }
-            if (Input.GetKeyDown(KeyCode.Escape) && inventario.active)
+            if (Input.GetKeyDown(KeyCode.Escape) && (inventario.active || GetMapa()))
             {
                 return;
             }

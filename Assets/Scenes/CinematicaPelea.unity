@@ -22541,7 +22541,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 867266775, guid: 36bf8c876098f884d9f92b0dae80c5c9, type: 3}
+  m_Sprite: {fileID: -40078248, guid: c1236cdc3d83c974aa255e07a948dfa6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22576,8 +22576,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000061035156, y: -213.99997}
-  m_SizeDelta: {x: 450.3, y: 55.5}
+  m_AnchoredPosition: {x: 0.000061035156, y: -197.7}
+  m_SizeDelta: {x: 469.2, y: 106.2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &649722758
 PrefabInstance:
@@ -65515,6 +65515,9 @@ MonoBehaviour:
   antonio: {fileID: 0}
   pausa: {fileID: 975049150}
   ajustes: {fileID: 0}
+  controles: {fileID: 0}
+  archivos: {fileID: 0}
+  mapa: {fileID: 0}
 --- !u!82 &2116293421
 AudioSource:
   m_ObjectHideFlags: 0

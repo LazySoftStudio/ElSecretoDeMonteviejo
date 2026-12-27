@@ -1382,6 +1382,7 @@ MonoBehaviour:
   ajustes: {fileID: 0}
   controles: {fileID: 0}
   archivos: {fileID: 0}
+  mapa: {fileID: 0}
 --- !u!114 &1286820995
 MonoBehaviour:
   m_ObjectHideFlags: 0

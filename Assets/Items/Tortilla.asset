@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Tortilla
   m_EditorClassIdentifier: 
   item:
-    imagen: {fileID: 1496597455, guid: 4e6e21c0bfd21a04aae8eb77b906d178, type: 3}
+    imagen: {fileID: 1699022610, guid: 84bfdf5aa14040a4abd02586a00bdf59, type: 3}
     nombreItem: Tortilla
     type: 0

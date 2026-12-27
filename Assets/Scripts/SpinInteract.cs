@@ -4,7 +4,8 @@ using UnityEngine;
 public class SpinInteract : MonoBehaviour, IInteractive
 {
     private enum Fase { Quieto, Vuelta, Elevando, Rebotando, Volviendo }
-
+    public GameObject interact;
+    public GameObject pausa;
     [Header("Vueltas sueltas (grados por segundo)")]
     [SerializeField] private float[] vueltaSpeeds = { 180f, 360f, 720f };
 
@@ -32,6 +33,10 @@ public class SpinInteract : MonoBehaviour, IInteractive
     private Vector3 posInicioRegreso;
     private Quaternion rotInicioRegreso;
     private Outline outline;
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip musicaFinal;
 
     private void Awake()
     {
@@ -61,11 +66,15 @@ public class SpinInteract : MonoBehaviour, IInteractive
             fase = Fase.Vuelta;
             currentSpeed = vueltaSpeeds[interacciones - 1];
             gradosGirados = 0f;
+            audioSource.clip = musicaFinal;
+            audioSource.Play();
         }
         else
         {
             fase = Fase.Elevando;
             tiempo = 0f;
+            audioSource.clip = musicaFinal;
+            audioSource.Play();
         }
     }
 
@@ -82,6 +91,14 @@ public class SpinInteract : MonoBehaviour, IInteractive
 
     private void Update()
     {
+        if (pausa.gameObject.activeInHierarchy)
+        {
+            audioSource.Pause();
+        }
+        else
+        {
+            audioSource.UnPause();
+        }
         switch (fase)
         {
             case Fase.Vuelta:
@@ -119,6 +136,7 @@ public class SpinInteract : MonoBehaviour, IInteractive
                 if (tVuelta >= 1f)
                 {
                     Parar();
+                    interact.SetActive(false);
                     interacciones = 0; // vuelve a empezar el ciclo
                 }
                 break;
@@ -178,7 +196,9 @@ public class SpinInteract : MonoBehaviour, IInteractive
     private void Parar()
     {
         outline.enabled = false;
+        audioSource.Stop();
         fase = Fase.Quieto;
         transform.SetPositionAndRotation(initialPos, initialRot);
+        interact.SetActive(true);
     }
 }
