@@ -6,6 +6,7 @@ using BehaviourAPI.Core.Perceptions;
 using BehaviourAPI.UnityToolkit;
 using BehaviourAPI.StateMachines;
 using BehaviourAPI.BehaviourTrees;
+using BehaviourAPI.UtilitySystems;
 
 // Comportamiento de los niños: el mismo script para todos. Las acciones y percepciones están en Nino
 [RequireComponent(typeof(Nino))]
@@ -30,9 +31,24 @@ public class FSMNino : BehaviourRunner
 
 	protected override BehaviourGraph CreateGraph()
 	{
+		UtilitySystem USNino = new UtilitySystem(1.3f);
 		FSM FSMNino = new FSM();
 		FSM FSMJugando = new FSM();
 		BehaviourTree BTJugar = new BehaviourTree();
+
+		// ---------------- US NIVEL 1: las necesidades del aldeano genérico. Si no tiene ninguna, juega ----------------
+
+		CurveFactor GanasComer = CrearNecesidad(USNino, "Comer", m_Nino.GanasComer, m_Nino.IrAComer);
+		CurveFactor GanasBanio = CrearNecesidad(USNino, "Banio", m_Nino.GanasBanio, m_Nino.IrAlBanio);
+		CurveFactor GanasDescansar = CrearNecesidad(USNino, "Descansar", m_Nino.GanasDescansar, m_Nino.IrADescansar);
+
+		MaxFusionFactor MayorNecesidad = USNino.CreateFusion<MaxFusionFactor>(GanasComer, GanasBanio, GanasDescansar);
+		LinearCurveFactor GanasJugar = USNino.CreateCurve<LinearCurveFactor>(MayorNecesidad); // cuanta más necesidad, menos ganas de jugar
+		GanasJugar.Slope = -1f;
+		GanasJugar.YIntercept = 1f;
+
+		SubsystemAction ComportamientoNino_action = new SubsystemAction(FSMNino, false, ExecutionInterruptOptions.Pause); // al volver, reanuda lo que hacía
+		USNino.CreateAction("ComportamientoNino", GanasJugar, ComportamientoNino_action);
 
 		// ---------------- FSM NIVEL 2: comportamiento general ----------------
 
@@ -126,7 +142,23 @@ public class FSMNino : BehaviourRunner
 		HaRecibidoAyuda = new PushPerception(HaRecibidoAyuda_1);
 		TurnoTerminado = new PushPerception(JugarTobogan, JugarColumpio, JugarCaballito, JugarBalancin, Reunirse, Correr);
 
-		return FSMNino;
+		return USNino;
+	}
+
+	// Apenas se nota hasta que pasa de la mitad, y entonces sube muy deprisa
+	private CurveFactor CrearNecesidad(UtilitySystem us, string nombre, System.Func<float> ganas, Action atender)
+	{
+		VariableFactor Ganas = us.CreateVariable(ganas, 0f, 1f);
+		SigmoidCurveFactor Curva = us.CreateCurve<SigmoidCurveFactor>(Ganas);
+		Curva.GrownRate = 12f;
+		Curva.Midpoint = 0.6f;
+
+		FunctionalAction Atender_action = new FunctionalAction();
+		Atender_action.onStarted = atender;
+		Atender_action.onUpdated = () => Status.Running; // termina cuando se le quitan las ganas
+		Atender_action.onStopped = m_Nino.TerminarNecesidad;
+		us.CreateAction(nombre, Curva, Atender_action);
+		return Curva;
 	}
 
 	// Secuencia "¿está libre? -> jugar", igual en todos los juegos

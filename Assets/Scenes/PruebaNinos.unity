@@ -12042,6 +12042,7 @@ MonoBehaviour:
   FinAtardecer: 19
   snapshotDia: {fileID: 24500006, guid: 3fa0aa9eb3de4c64ea5217731a37588d, type: 2}
   snapshotNoche: {fileID: -3620111788984136730, guid: 3fa0aa9eb3de4c64ea5217731a37588d, type: 2}
+  perro: {fileID: 0}
 --- !u!4 &296562775
 Transform:
   m_ObjectHideFlags: 0
@@ -14301,6 +14302,7 @@ MonoBehaviour:
   ajustes: {fileID: 96836807}
   controles: {fileID: 939102337}
   archivos: {fileID: 0}
+  mapa: {fileID: 0}
 --- !u!82 &363744738
 AudioSource:
   m_ObjectHideFlags: 0
@@ -69790,6 +69792,11 @@ MonoBehaviour:
   - {fileID: 1415194264}
   - {fileID: 147273293}
   - {fileID: 727366711}
+  zonasProhibidas:
+  - m_Center: {x: -1938, y: 0, z: 146}
+    m_Extent: {x: 32, y: 10, z: 24}
+  - m_Center: {x: -1953, y: 0, z: 106}
+    m_Extent: {x: 17, y: 10, z: 16}
 --- !u!4 &1848665736
 Transform:
   m_ObjectHideFlags: 0
