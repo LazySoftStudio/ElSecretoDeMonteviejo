@@ -64,6 +64,9 @@ public class CicloDiaNoche : MonoBehaviour
         if (perro != null)
             perro.EstablecerEsDeNoche(Hora >= FinAtardecer || Hora < InicioAmanecer);
     }
+    
+    public bool EsDeDia() { return esDeDia; }
+    public bool EsDeNoche() { return !esDeDia; }
 
     void ControlarMusica()
     {

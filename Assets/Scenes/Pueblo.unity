@@ -25369,7 +25369,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -12}
+  m_AnchoredPosition: {x: 0, y: -11.999985}
   m_SizeDelta: {x: -163.7043, y: -54.7145}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &563658270
@@ -28905,6 +28905,7 @@ Transform:
   - {fileID: 1114355981}
   - {fileID: 554577831}
   - {fileID: 1570082605}
+  - {fileID: 1671050274}
   - {fileID: 1226704164}
   - {fileID: 132922856}
   - {fileID: 1478594109}
@@ -65093,6 +65094,1235 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1670816361}
   m_CullTransparentMesh: 1
+--- !u!1001 &1671050273
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 654032308}
+    m_Modifications:
+    - target: {fileID: -8947721429646055568, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -8724317992106599296, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 38.67
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.8293029
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -57.606266
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8215400076894788969, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -7116729772248459386, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -7042359011663467311, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -6628517603381524946, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -6492982321993111219, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -6466855555784457850, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -5627276092386588052, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -4611134203130613133, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -4430895319259161206, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -4122043556004881399, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -3567747203022867173, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -3073443276112835712, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -2741268862377362625, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -2527699520805880104, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -1719597122006743444, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -1107483713406828136, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -888668713919285938, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -799278946883600530, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -317923138846254646, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Name
+      value: Agricultor
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1742159889731058880, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2051065139447891432, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622006750221537453, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3863583061847828497, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5203617486392449148, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Avatar
+      value: 
+      objectReference: {fileID: 9000000, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+    - target: {fileID: 5866666021909216657, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 7fa74f13cac3e644e8cb3bba65f80966, type: 2}
+    - target: {fileID: 5866666021909216657, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6200788650167141319, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7295307656772981193, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7652937105370874498, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8395057430454766711, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1735577662}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1671050284}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1671050279}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1671050280}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1671050283}
+    - targetCorrespondingSourceObject: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1671050282}
+    - targetCorrespondingSourceObject: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1671050281}
+    - targetCorrespondingSourceObject: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1671050278}
+  m_SourcePrefab: {fileID: 100100000, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+--- !u!4 &1671050274 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+  m_PrefabInstance: {fileID: 1671050273}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1671050275 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 484710527919542846, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+  m_PrefabInstance: {fileID: 1671050273}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1671050276 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+  m_PrefabInstance: {fileID: 1671050273}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1671050277 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+  m_PrefabInstance: {fileID: 1671050273}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1671050278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671050275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e4066387b85a6449a52002029eef891, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ct: {fileID: 11400000, guid: 5f058216e02978849b52cf9103979a1e, type: 2}
+  nma: {fileID: 1671050280}
+  aldeGen: {fileID: 1671050279}
+  anteriorPos: {x: 0, y: 0, z: 0}
+--- !u!114 &1671050279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671050277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d94297059f8b05439a15efa621c5d50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mundo: {fileID: 1770586329}
+  cansancio: 0
+  ganasComer: 0
+  ganasIrBanio: 0
+  ganasTrabajar: 0
+  incremento: 0.0001
+  tiempoEsperaComer: 3
+  tiempoEsperaDescansar: 5
+  tiempoEsperaBanio: 3
+  accionActual: 0
+  pausa: {fileID: 371839579}
+  pausar: 0
+  objetoCabeza: {fileID: 1735577663}
+  comer: {fileID: 21300000, guid: 2c4b8e70a82a73844b2425294de69525, type: 3}
+  banio: {fileID: 21300000, guid: 11c74bb13c8d37341ae7e0373d38bca1, type: 3}
+  descansar: {fileID: 21300000, guid: 8af9bd0d444b2214796de9033b330dd3, type: 3}
+  animator: {fileID: 1671050276}
+--- !u!195 &1671050280
+NavMeshAgent:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671050277}
+  m_Enabled: 1
+  m_AgentTypeID: -1372625422
+  m_Radius: 0.005
+  m_Speed: 2
+  m_Acceleration: 4
+  avoidancePriority: 50
+  m_AngularSpeed: 120
+  m_StoppingDistance: 0.5
+  m_AutoTraverseOffMeshLink: 1
+  m_AutoBraking: 1
+  m_AutoRepath: 1
+  m_Height: 0.02
+  m_BaseOffset: 0
+  m_WalkableMask: 4294967295
+  m_ObstacleAvoidanceType: 4
+--- !u!114 &1671050281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671050275}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
+--- !u!64 &1671050282
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671050275}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7432828601640523201, guid: 1ca38772f0d42f74c856312bc4564f91, type: 3}
+--- !u!114 &1671050283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671050277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7d43076e1cf3414b992e1000cc91855, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  aldeanoGen: {fileID: 1671050279}
+  trabajo: {fileID: -1612503527, guid: b287a7e37d3b16b459e4748405e61cb5, type: 3}
+--- !u!114 &1671050284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671050277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7033c32493b38240a6a2c47736ac9c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  executeOnLoop: 0
+  interruptOptions: 0
+  _eventHandler:
+    debugStatusChanges: 0
+    identifier: 
+  data:
+    graphs:
+    - name: AldeanoGenericoUS
+      id: 5fc972f9-54f4-4d33-86fd-d5dcb0e22b34
+      graph:
+        rid: 623657818263912702
+      nodes:
+      - name: Cansancio
+        id: 7a773cb2-22f5-470f-934d-2aa0bf54f9df
+        position: {x: 0, y: 0}
+        node:
+          rid: 623657818263912705
+        references:
+        - fieldName: Variable
+          value:
+            rid: 623657818263912706
+          fieldType: System.Func`1[[System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        parentIds:
+        - b965e86e-4ffa-4e4d-bb61-770826c0e346
+        childIds: []
+      - name: GanasDescansar
+        id: b965e86e-4ffa-4e4d-bb61-770826c0e346
+        position: {x: 300, y: 0}
+        node:
+          rid: 623657818263912707
+        references: []
+        parentIds:
+        - 29bd9a52-23ad-4f16-b655-0d921e3faeaf
+        - 91ace487-7940-4bda-b6d7-c5c8c86fcfd7
+        childIds:
+        - 7a773cb2-22f5-470f-934d-2aa0bf54f9df
+      - name: Descansar
+        id: 29bd9a52-23ad-4f16-b655-0d921e3faeaf
+        position: {x: 600, y: -100}
+        node:
+          rid: 623657818263912708
+        references:
+        - fieldName: Action
+          value:
+            rid: 623657818263912723
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds: []
+        childIds:
+        - b965e86e-4ffa-4e4d-bb61-770826c0e346
+      - name: GanasComer
+        id: c404e1e1-5e11-4055-90bf-76bc2ce2e2f5
+        position: {x: 0, y: 200}
+        node:
+          rid: 623657818263912731
+        references:
+        - fieldName: Variable
+          value:
+            rid: 623657818263912732
+          fieldType: System.Func`1[[System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        parentIds:
+        - 7dadcf81-f63b-43a7-b66e-4479dde616b9
+        childIds: []
+      - name: Comer
+        id: 477a2c87-0390-45a3-bd4f-2e06b4cfcea4
+        position: {x: 600, y: 100}
+        node:
+          rid: 623657818263912734
+        references:
+        - fieldName: Action
+          value:
+            rid: 623657818263912735
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds: []
+        childIds:
+        - 7dadcf81-f63b-43a7-b66e-4479dde616b9
+      - name: GanasComer
+        id: 7dadcf81-f63b-43a7-b66e-4479dde616b9
+        position: {x: 300, y: 200}
+        node:
+          rid: 623657818263912736
+        references: []
+        parentIds:
+        - 477a2c87-0390-45a3-bd4f-2e06b4cfcea4
+        - 91ace487-7940-4bda-b6d7-c5c8c86fcfd7
+        childIds:
+        - c404e1e1-5e11-4055-90bf-76bc2ce2e2f5
+      - name: GanasBanio
+        id: f452f0a3-b81c-4c58-95f6-3d68de82f53e
+        position: {x: 0, y: 400}
+        node:
+          rid: 623657818263912747
+        references:
+        - fieldName: Variable
+          value:
+            rid: 623657818263912748
+          fieldType: System.Func`1[[System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        parentIds:
+        - d6e4a702-6699-40d5-baee-4678e741cc64
+        childIds: []
+      - name: Banio
+        id: 01b54d92-173b-4d17-a07c-7efb6f839559
+        position: {x: 600, y: 500}
+        node:
+          rid: 623657818263912749
+        references:
+        - fieldName: Action
+          value:
+            rid: 623657818263912750
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds: []
+        childIds:
+        - d6e4a702-6699-40d5-baee-4678e741cc64
+      - name: "GanasIrBa\xF1o"
+        id: d6e4a702-6699-40d5-baee-4678e741cc64
+        position: {x: 300, y: 400}
+        node:
+          rid: 623657818263912751
+        references: []
+        parentIds:
+        - 01b54d92-173b-4d17-a07c-7efb6f839559
+        - 91ace487-7940-4bda-b6d7-c5c8c86fcfd7
+        childIds:
+        - f452f0a3-b81c-4c58-95f6-3d68de82f53e
+      - name: Trabajar
+        id: 91ace487-7940-4bda-b6d7-c5c8c86fcfd7
+        position: {x: 642.4, y: 315.19998}
+        node:
+          rid: 623657886599872583
+        references: []
+        parentIds:
+        - 864cf6c1-8fbf-486a-8299-4750665882d6
+        childIds:
+        - b965e86e-4ffa-4e4d-bb61-770826c0e346
+        - 7dadcf81-f63b-43a7-b66e-4479dde616b9
+        - d6e4a702-6699-40d5-baee-4678e741cc64
+      - name: GanasTrabajar
+        id: 864cf6c1-8fbf-486a-8299-4750665882d6
+        position: {x: 900, y: 300}
+        node:
+          rid: 623657886599872584
+        references: []
+        parentIds:
+        - 0ccd6034-f1c1-4a7c-beb8-0e853c20379f
+        childIds:
+        - 91ace487-7940-4bda-b6d7-c5c8c86fcfd7
+      - name: Trabajar
+        id: 0ccd6034-f1c1-4a7c-beb8-0e853c20379f
+        position: {x: 1200, y: 300}
+        node:
+          rid: 623657886599872585
+        references:
+        - fieldName: Action
+          value:
+            rid: 1067863926218948639
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds: []
+        childIds:
+        - 864cf6c1-8fbf-486a-8299-4750665882d6
+    - name: newstackfsmgraph
+      id: d615f287-b2ee-4c55-90a3-952f68bb79f2
+      graph:
+        rid: 1067863926218948608
+      nodes:
+      - name: Trabajando_campo
+        id: 2e75b7fe-d2d9-42d3-a35a-8b90d8231cd4
+        position: {x: 636.5945, y: 343.94205}
+        node:
+          rid: 1067863926218948609
+        references:
+        - fieldName: Action
+          value:
+            rid: 1067863926218948640
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - cb0aa2ab-1325-491c-a178-1f419a6e3cbc
+        - f69bb852-f10a-4350-9fd9-125bebde894e
+        childIds:
+        - c2804391-d784-4d4b-8e71-efc18745f247
+        - 9909b6be-971f-432b-a44b-37e7daa1dfaf
+        - 0c2a2815-bc5d-413f-ac6a-55f96e5c962f
+      - name: "Es de d\xEDa"
+        id: cb0aa2ab-1325-491c-a178-1f419a6e3cbc
+        position: {x: 846.5, y: 70}
+        node:
+          rid: 1067863926218948610
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 2b147499-f3ea-4683-9864-25847f5608bf
+        childIds:
+        - 2e75b7fe-d2d9-42d3-a35a-8b90d8231cd4
+      - name: Es de noche
+        id: c2804391-d784-4d4b-8e71-efc18745f247
+        position: {x: 403, y: 68.5}
+        node:
+          rid: 1067863926218948611
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 2e75b7fe-d2d9-42d3-a35a-8b90d8231cd4
+        childIds:
+        - 2b147499-f3ea-4683-9864-25847f5608bf
+      - name: En casa
+        id: 2b147499-f3ea-4683-9864-25847f5608bf
+        position: {x: 631.5, y: -285.5}
+        node:
+          rid: 1067863926218948612
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - c2804391-d784-4d4b-8e71-efc18745f247
+        childIds:
+        - cb0aa2ab-1325-491c-a178-1f419a6e3cbc
+      - name: Hora de descanso
+        id: 9909b6be-971f-432b-a44b-37e7daa1dfaf
+        position: {x: 102.5, y: 655}
+        node:
+          rid: 1067863926218948613
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 2e75b7fe-d2d9-42d3-a35a-8b90d8231cd4
+        childIds:
+        - 789cbcdd-ea32-4065-ab82-2b31ed7521d7
+      - name: Hora de descanso
+        id: f69bb852-f10a-4350-9fd9-125bebde894e
+        position: {x: 465, y: 724}
+        node:
+          rid: 1067863926218948614
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 789cbcdd-ea32-4065-ab82-2b31ed7521d7
+        childIds:
+        - 2e75b7fe-d2d9-42d3-a35a-8b90d8231cd4
+      - name: Descansando
+        id: 789cbcdd-ea32-4065-ab82-2b31ed7521d7
+        position: {x: 250.94438, y: 954.34906}
+        node:
+          rid: 1067863926218948615
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 9909b6be-971f-432b-a44b-37e7daa1dfaf
+        childIds:
+        - f69bb852-f10a-4350-9fd9-125bebde894e
+        - 494c09d4-93b1-4d6b-82e3-2540043d062d
+      - name: Animal cerca
+        id: 0c2a2815-bc5d-413f-ac6a-55f96e5c962f
+        position: {x: 1069.5, y: 692.5}
+        node:
+          rid: 1067863926218948616
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 2e75b7fe-d2d9-42d3-a35a-8b90d8231cd4
+        childIds:
+        - fb8d5985-d847-4a9b-acf4-e9b31515e490
+      - name: Animal cerca
+        id: 494c09d4-93b1-4d6b-82e3-2540043d062d
+        position: {x: 865, y: 910.5}
+        node:
+          rid: 1067863926218948617
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 789cbcdd-ea32-4065-ab82-2b31ed7521d7
+        childIds:
+        - fb8d5985-d847-4a9b-acf4-e9b31515e490
+      - name: Acariciando
+        id: fb8d5985-d847-4a9b-acf4-e9b31515e490
+        position: {x: 1357.3809, y: 1045.6016}
+        node:
+          rid: 1067863926218948618
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 0c2a2815-bc5d-413f-ac6a-55f96e5c962f
+        - 494c09d4-93b1-4d6b-82e3-2540043d062d
+        childIds:
+        - 144f1d41-8c76-48da-90cf-344e813148cc
+      - name: Fin Acariciando
+        id: 144f1d41-8c76-48da-90cf-344e813148cc
+        position: {x: 1762, y: 1073}
+        node:
+          rid: 1067863926218948619
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - fb8d5985-d847-4a9b-acf4-e9b31515e490
+        childIds: []
+    - name: Nivel3-Agricultor-Trabajando
+      id: 74b9cca5-06a9-49e6-8de2-40d5c0a8ebff
+      graph:
+        rid: 1067863926218948620
+      nodes:
+      - name: Loop Until Fail
+        id: df8e8a63-33d5-4668-b2d8-3ce8eb0a74c6
+        position: {x: 225, y: 0}
+        node:
+          rid: 1067863926218948621
+        references: []
+        parentIds: []
+        childIds:
+        - 6d4f3a11-edbf-41bc-8a48-9efa9468fde9
+      - name: 
+        id: 6d4f3a11-edbf-41bc-8a48-9efa9468fde9
+        position: {x: 225, y: 200}
+        node:
+          rid: 1067863926218948622
+        references: []
+        parentIds:
+        - df8e8a63-33d5-4668-b2d8-3ce8eb0a74c6
+        childIds:
+        - 4db65c98-853d-4ef7-a1b1-3fe071a213bc
+        - 39c0490b-7773-4dda-aa74-de3cbeef3c78
+        - 61763869-c73b-49e9-bfe4-e20d5f0291d4
+        - 6decc102-6294-4603-8826-4e2af0847948
+      - name: "\xBFEs de d\xEDa?"
+        id: 4db65c98-853d-4ef7-a1b1-3fe071a213bc
+        position: {x: -450, y: 400}
+        node:
+          rid: 1067863926218948623
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 6d4f3a11-edbf-41bc-8a48-9efa9468fde9
+        childIds: []
+      - name: "\xBFNo es hora de descansar?"
+        id: 39c0490b-7773-4dda-aa74-de3cbeef3c78
+        position: {x: -150, y: 400}
+        node:
+          rid: 1067863926218948624
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 6d4f3a11-edbf-41bc-8a48-9efa9468fde9
+        childIds: []
+      - name: "\xBFNo hay animal cerca?"
+        id: 61763869-c73b-49e9-bfe4-e20d5f0291d4
+        position: {x: 150, y: 400}
+        node:
+          rid: 1067863926218948625
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 6d4f3a11-edbf-41bc-8a48-9efa9468fde9
+        childIds: []
+      - name: 
+        id: a8ca82ef-a716-4697-afca-67766430c165
+        position: {x: 900, y: 600}
+        node:
+          rid: 1067863926218948626
+        references: []
+        parentIds:
+        - 6decc102-6294-4603-8826-4e2af0847948
+        childIds:
+        - 42b64c68-87db-4598-9029-caccfec277c2
+        - dee2532e-c8ae-4a1a-9d4e-87776bfe14bd
+        - 3754b512-2f7d-4b74-a964-f33d0f60d2c8
+      - name: "\xBFHay hueco libre?"
+        id: 42b64c68-87db-4598-9029-caccfec277c2
+        position: {x: 450, y: 800}
+        node:
+          rid: 1067863926218948627
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - a8ca82ef-a716-4697-afca-67766430c165
+        childIds:
+        - 5c9ba55a-860c-4dc3-bd1a-e0952e5a71f4
+      - name: "\xBFHay plantas por recolectar"
+        id: dee2532e-c8ae-4a1a-9d4e-87776bfe14bd
+        position: {x: 750, y: 800}
+        node:
+          rid: 1067863926218948628
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - a8ca82ef-a716-4697-afca-67766430c165
+        childIds:
+        - 15bf6e2b-1cdc-473e-9196-5b223632bdb2
+      - name: Plantar
+        id: 5c9ba55a-860c-4dc3-bd1a-e0952e5a71f4
+        position: {x: 450, y: 1000}
+        node:
+          rid: 1067863926218948629
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 42b64c68-87db-4598-9029-caccfec277c2
+        childIds: []
+      - name: Recolectar
+        id: 15bf6e2b-1cdc-473e-9196-5b223632bdb2
+        position: {x: 750, y: 1000}
+        node:
+          rid: 1067863926218948630
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - dee2532e-c8ae-4a1a-9d4e-87776bfe14bd
+        childIds: []
+      - name: 
+        id: 3754b512-2f7d-4b74-a964-f33d0f60d2c8
+        position: {x: 1350, y: 800}
+        node:
+          rid: 1067863926218948631
+        references: []
+        parentIds:
+        - a8ca82ef-a716-4697-afca-67766430c165
+        childIds:
+        - b18b827f-492d-4ebe-bf93-a2cd8c8808b6
+        - 3dbce02d-f6d3-4adb-8883-e2b9443e149e
+        - fb194a5f-bd66-4eb4-9251-ab12c1993f1c
+      - name: "\xBFHay plantas por regar?"
+        id: b18b827f-492d-4ebe-bf93-a2cd8c8808b6
+        position: {x: 1050, y: 1000}
+        node:
+          rid: 1067863926218948632
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 3754b512-2f7d-4b74-a964-f33d0f60d2c8
+        childIds: []
+      - name: "\xBFTengo agua en la regadera?"
+        id: d41b57f7-e408-4a5d-8e26-e6ff04d2b59b
+        position: {x: 1200, y: 1200}
+        node:
+          rid: 1067863926218948634
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 3dbce02d-f6d3-4adb-8883-e2b9443e149e
+        childIds: []
+      - name: Rellenar
+        id: c7910e5a-b125-48d9-8119-29d3ccc362bb
+        position: {x: 1500, y: 1200}
+        node:
+          rid: 1067863926218948635
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 3dbce02d-f6d3-4adb-8883-e2b9443e149e
+        childIds: []
+      - name: Regar
+        id: fb194a5f-bd66-4eb4-9251-ab12c1993f1c
+        position: {x: 1650, y: 1000}
+        node:
+          rid: 1067863926218948636
+        references:
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 3754b512-2f7d-4b74-a964-f33d0f60d2c8
+        childIds: []
+      - name: 
+        id: 3dbce02d-f6d3-4adb-8883-e2b9443e149e
+        position: {x: 1350, y: 1000}
+        node:
+          rid: 1067863926218948637
+        references: []
+        parentIds:
+        - 3754b512-2f7d-4b74-a964-f33d0f60d2c8
+        childIds:
+        - d41b57f7-e408-4a5d-8e26-e6ff04d2b59b
+        - c7910e5a-b125-48d9-8119-29d3ccc362bb
+      - name: 
+        id: 6decc102-6294-4603-8826-4e2af0847948
+        position: {x: 900, y: 400}
+        node:
+          rid: 1067863926218948638
+        references: []
+        parentIds:
+        - 6d4f3a11-edbf-41bc-8a48-9efa9468fde9
+        childIds:
+        - a8ca82ef-a716-4697-afca-67766430c165
+    pushPerceptions:
+    - name: newpushPerception
+      targetNodeIds: []
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 623657818263912702
+      type: {class: UtilitySystem, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        Inertia: 1.3
+    - rid: 623657818263912705
+      type: {class: VariableFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        min: 0
+        max: 1
+    - rid: 623657818263912706
+      type: {class: SerializedContextMethod, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        componentName: AldeanoGenerico
+        methodName: IncrementarCansancio
+    - rid: 623657818263912707
+      type: {class: LinearCurveFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        Slope: 1
+        YIntercept: 0
+    - rid: 623657818263912708
+      type: {class: UtilityAction, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        FinishSystemOnComplete: 0
+    - rid: 623657818263912723
+      type: {class: SimpleAction, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        method:
+          componentName: AldeanoGenerico
+          methodName: IrADescansar
+    - rid: 623657818263912731
+      type: {class: VariableFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        min: 0
+        max: 1
+    - rid: 623657818263912732
+      type: {class: SerializedContextMethod, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        componentName: AldeanoGenerico
+        methodName: IncrementarGanasComer
+    - rid: 623657818263912734
+      type: {class: UtilityAction, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        FinishSystemOnComplete: 0
+    - rid: 623657818263912735
+      type: {class: SimpleAction, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        method:
+          componentName: AldeanoGenerico
+          methodName: IrAComer
+    - rid: 623657818263912736
+      type: {class: SigmoidCurveFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        GrownRate: 35
+        Midpoint: 0.8
+    - rid: 623657818263912747
+      type: {class: VariableFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        min: 0
+        max: 1
+    - rid: 623657818263912748
+      type: {class: SerializedContextMethod, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        componentName: AldeanoGenerico
+        methodName: IncrementarGanasBanio
+    - rid: 623657818263912749
+      type: {class: UtilityAction, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        FinishSystemOnComplete: 0
+    - rid: 623657818263912750
+      type: {class: SimpleAction, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        method:
+          componentName: AldeanoGenerico
+          methodName: IrABanio
+    - rid: 623657818263912751
+      type: {class: SigmoidCurveFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        GrownRate: 35
+        Midpoint: 0.5
+    - rid: 623657886599872583
+      type: {class: WeightedFusionFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        Weights:
+        - 0.33
+        - 0.33
+        - 0.33
+    - rid: 623657886599872584
+      type: {class: LinearCurveFactor, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        Slope: -1
+        YIntercept: 1
+    - rid: 623657886599872585
+      type: {class: UtilityAction, ns: BehaviourAPI.UtilitySystems, asm: BehaviourAPI.UtilitySystems}
+      data:
+        PullingEnabled: 1
+        FinishSystemOnComplete: 0
+    - rid: 1067863926218948608
+      type: {class: StackFSM, ns: BehaviourAPI.StateMachines.StackFSMs, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 1067863926218948609
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 1067863926218948610
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: -1
+    - rid: 1067863926218948611
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: -1
+    - rid: 1067863926218948612
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 1067863926218948613
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: -1
+    - rid: 1067863926218948614
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: -1
+    - rid: 1067863926218948615
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 1067863926218948616
+      type: {class: PushTransition, ns: BehaviourAPI.StateMachines.StackFSMs, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: -1
+    - rid: 1067863926218948617
+      type: {class: PushTransition, ns: BehaviourAPI.StateMachines.StackFSMs, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: -1
+    - rid: 1067863926218948618
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 1067863926218948619
+      type: {class: PopTransition, ns: BehaviourAPI.StateMachines.StackFSMs, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: -1
+    - rid: 1067863926218948620
+      type: {class: BehaviourTree, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948621
+      type: {class: LoopUntilNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data:
+        TargetStatus: 4
+        MaxIterations: -1
+    - rid: 1067863926218948622
+      type: {class: SequencerNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data:
+        IsRandomized: 0
+    - rid: 1067863926218948623
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948624
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948625
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948626
+      type: {class: SelectorNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data:
+        IsRandomized: 0
+    - rid: 1067863926218948627
+      type: {class: ConditionNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948628
+      type: {class: ConditionNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948629
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948630
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948631
+      type: {class: SequencerNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data:
+        IsRandomized: 0
+    - rid: 1067863926218948632
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948634
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948635
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948636
+      type: {class: LeafNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948637
+      type: {class: SelectorNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data:
+        IsRandomized: 0
+    - rid: 1067863926218948638
+      type: {class: SuccederNode, ns: BehaviourAPI.BehaviourTrees, asm: BehaviourAPI.BehaviourTrees}
+      data: 
+    - rid: 1067863926218948639
+      type: {class: SubgraphAction, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        ExecuteOnLoop: 0
+        InterruptOptions: 2
+        subgraphId: d615f287-b2ee-4c55-90a3-952f68bb79f2
+    - rid: 1067863926218948640
+      type: {class: SubgraphAction, ns: BehaviourAPI.UnityToolkit.GUIDesigner.Framework, asm: BehaviourAPI.UnityToolkit.GUIDesigner.Framework}
+      data:
+        ExecuteOnLoop: 0
+        InterruptOptions: 2
+        subgraphId: 74b9cca5-06a9-49e6-8de2-40d5c0a8ebff
 --- !u!1 &1672270844
 GameObject:
   m_ObjectHideFlags: 0
@@ -67359,6 +68589,93 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!1 &1735577661
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1735577662}
+  - component: {fileID: 1735577663}
+  m_Layer: 7
+  m_Name: ObjetoCabeza
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1735577662
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1735577661}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.02362, z: 0.00073}
+  m_LocalScale: {x: 0.0003, y: 0.0003, z: 0.0003}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 1671050274}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1735577663
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1735577661}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: 11c74bb13c8d37341ae7e0373d38bca1, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &1737895633
 GameObject:
   m_ObjectHideFlags: 0
