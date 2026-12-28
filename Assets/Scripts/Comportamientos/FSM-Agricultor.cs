@@ -2,11 +2,11 @@ using BehaviourAPI.Core;
 using UnityEngine;
 using UnityEngine.AI;
 
-public class Agricultor : MonoBehaviour
+public class FSM_Agricultor : MonoBehaviour// se han comentado cosas porque dan error y no se puede jugar con errores
 {
     [Header("Lugares")]
     [SerializeField] Transform casa;
-    [SerializeField] Huerto huerto;
+    //[SerializeField] Huerto huerto;
     [SerializeField] Transform pozo;
 
     [Header("Cubo")]
@@ -45,7 +45,7 @@ public class Agricultor : MonoBehaviour
     {
         if (animator != null) animator.SetFloat("Velocidad", agent.velocity.magnitude);
 
-        if (esNoche && EsDeDia()) huerto.NuevoDia();
+        //if (esNoche && EsDeDia()) huerto.NuevoDia();
         esNoche = EsDeNoche();
     }
 
@@ -74,23 +74,26 @@ public class Agricultor : MonoBehaviour
 
     //PERCEPCIONES PLANTAS
 
-    public bool HayHueco() => huerto.ParcelaLibre() >= 0;
-    public bool HayCultivosRecoger() => huerto.PrimeroMaduro() != null;
-    public bool HayCultivosRegar() => huerto.PrimeroSinRegar() != null;
+    //public bool HayHueco() => huerto.ParcelaLibre() >= 0;
+    //public bool HayCultivosRecoger() => huerto.PrimeroMaduro() != null;
+    //public bool HayCultivosRegar() => huerto.PrimeroSinRegar() != null;
 
     //PERCEPCIONES REGADERA
 
     public bool TengoAgua()
     {
+        /*
         Cultivo cultivo = huerto.PrimeroSinRegar();
         return cultivo != null && nivelRegadera >= cultivo.consumo;
+        */
+        return true;
     }
 
     //PERCEPCIONES DEL ARBOL
     public Status CheckEsDia() => AStatus(EsDeDia());
     public Status CheckNoDescanso() => AStatus(!HoraDescanso());
     public Status CheckSinAnimales() => AStatus(!AnimalCerca());
-    public Status CheckHayRegar() => AStatus(HayCultivosRegar());
+    //public Status CheckHayRegar() => AStatus(HayCultivosRegar());
     public Status CheckTengoAgua() => AStatus(TengoAgua());
 
     //------------------ACCIONES------------------//
@@ -109,6 +112,7 @@ public class Agricultor : MonoBehaviour
 
     public Status Plantar()
     {
+        /*
         int parcela = huerto.ParcelaLibre();
         if (parcela < 0) return Status.Failure;
 
@@ -116,11 +120,13 @@ public class Agricultor : MonoBehaviour
         if (!Animacion("Plantar", tiempoPlantar)) return Status.Running; 
 
         huerto.Plantar(parcela);
+        */
         return Status.Success;
     }
 
     public Status Recolectar()
     {
+        /*
         Cultivo cultivo = huerto.PrimeroMaduro();
         if (cultivo == null) return Status.Failure;
 
@@ -128,6 +134,7 @@ public class Agricultor : MonoBehaviour
         if (!Animacion("Recolectar", tiempoRecolectar)) return Status.Running; 
 
         huerto.Recolectar(cultivo);
+        */
         return Status.Success;
     }
 
@@ -142,6 +149,7 @@ public class Agricultor : MonoBehaviour
 
     public Status Regar()
     {
+        /*
         Cultivo cultivo = huerto.PrimeroSinRegar();
         if (cultivo == null) return Status.Failure;
 
@@ -150,6 +158,7 @@ public class Agricultor : MonoBehaviour
 
         cultivo.Regar();
         nivelRegadera -= cultivo.consumo;
+        */
         return Status.Success; 
     }
 

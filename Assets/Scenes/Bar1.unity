@@ -372,7 +372,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion1
         m_Mode: 1
@@ -2916,7 +2916,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion2
         m_Mode: 1
@@ -3139,6 +3139,7 @@ MonoBehaviour:
   FinAtardecer: 19
   snapshotDia: {fileID: 0}
   snapshotNoche: {fileID: 0}
+  perro: {fileID: 0}
 --- !u!4 &158068400
 Transform:
   m_ObjectHideFlags: 0
@@ -4632,7 +4633,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion2
         m_Mode: 1
@@ -15514,7 +15515,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion2
         m_Mode: 1
@@ -18182,7 +18183,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion1
         m_Mode: 1
@@ -18979,7 +18980,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -23759,7 +23760,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion3
         m_Mode: 1
@@ -24062,7 +24063,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion1
         m_Mode: 1
@@ -24367,7 +24368,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion3
         m_Mode: 1
@@ -24530,7 +24531,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion1
         m_Mode: 1
@@ -32132,7 +32133,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1525006688}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: Opcion4
         m_Mode: 1
