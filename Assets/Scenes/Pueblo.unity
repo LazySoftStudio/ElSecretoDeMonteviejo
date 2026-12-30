@@ -5042,7 +5042,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   aldeanoGen: {fileID: 132922859}
+  animator: {fileID: 132922861}
   trabajo: {fileID: -1612503527, guid: b287a7e37d3b16b459e4748405e61cb5, type: 3}
+  bando: 1
+  caracterSegunBando: 0
+  agresividad: 0.3
+  sociabilidad: 1
+  rangoDeteccion: 8
+  distanciaJuntarse: 2.5
+  radioEncuentro: 0.8
+  tiempoMaxAcercarse: 8
+  esperaEntreEncuentros: 20
+  esperaEntreSaludos: 15
+  duracionSocial: 6
+  extraPorCompanero: 3
+  duracionDiscusion: 10
+  intervaloEnfado: 1.5
+  enfadoInicial: 40
+  cambioEnfado: 10
+  limiteEnfado: 100
+  umbralCalma: 60
+  calmaPorRecienLlegado: 20
+  resistenciaMaxima: 100
+  danoPorSegundo: 12
+  recuperacionPorSegundo: 3
+  umbralHuida: 0.3
+  probHuidaPorSegundo: 0.15
+  distanciaHuida: 10
+  multiplicadorHuida: 1.5
+  probBorracho: 0.3
+  duracionBorrachera: 30
+  multiplicadorVelocidadBorracho: 0.6
+  agresividadExtraBorracho: 0.25
+  triggerSaludar: Saludar
+  triggerFumar: 
+  triggerBailar: Bailar
+  triggerDiscutir: Interactuar
+  triggerPelear: Pelear
+  triggerBorracho: 
+  triggerFinAccion: FinInteractuar
 --- !u!195 &132922858
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -9136,6 +9174,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: -375911110503153384, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d4b5d7668527083449feb7e7ab325cd1, type: 2}
     - target: {fileID: -317923138846254646, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -25835,7 +25877,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -11.999985}
+  m_AnchoredPosition: {x: 0, y: -12}
   m_SizeDelta: {x: -163.7043, y: -54.7145}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &563658270
@@ -29426,6 +29468,7 @@ Transform:
   - {fileID: 1478594109}
   - {fileID: 2040180797}
   - {fileID: 1770586330}
+  - {fileID: 2094144383}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &654685023
@@ -52237,6 +52280,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: -375911110503153384, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d4b5d7668527083449feb7e7ab325cd1, type: 2}
     - target: {fileID: -317923138846254646, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -58726,7 +58773,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   aldeanoGen: {fileID: 1478594112}
+  animator: {fileID: 1478594114}
   trabajo: {fileID: -1612503527, guid: b287a7e37d3b16b459e4748405e61cb5, type: 3}
+  bando: 0
+  caracterSegunBando: 0
+  agresividad: 1
+  sociabilidad: 0.5
+  rangoDeteccion: 8
+  distanciaJuntarse: 2.5
+  radioEncuentro: 0.8
+  tiempoMaxAcercarse: 8
+  esperaEntreEncuentros: 20
+  esperaEntreSaludos: 15
+  duracionSocial: 6
+  extraPorCompanero: 3
+  duracionDiscusion: 10
+  intervaloEnfado: 1.5
+  enfadoInicial: 40
+  cambioEnfado: 10
+  limiteEnfado: 100
+  umbralCalma: 60
+  calmaPorRecienLlegado: 20
+  resistenciaMaxima: 100
+  danoPorSegundo: 12
+  recuperacionPorSegundo: 3
+  umbralHuida: 0.3
+  probHuidaPorSegundo: 0.15
+  distanciaHuida: 10
+  multiplicadorHuida: 1.5
+  probBorracho: 0.3
+  duracionBorrachera: 30
+  multiplicadorVelocidadBorracho: 0.6
+  agresividadExtraBorracho: 0.25
+  triggerSaludar: Saludar
+  triggerFumar: 
+  triggerBailar: Bailar2
+  triggerDiscutir: Interactuar
+  triggerPelear: Pelear
+  triggerBorracho: 
+  triggerFinAccion: FinInteractuar
 --- !u!195 &1478594111
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -63048,7 +63133,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   aldeanoGen: {fileID: 1570082602}
+  animator: {fileID: 1570082608}
   trabajo: {fileID: -1612503527, guid: b287a7e37d3b16b459e4748405e61cb5, type: 3}
+  bando: 1
+  caracterSegunBando: 0
+  agresividad: 0.3
+  sociabilidad: 1
+  rangoDeteccion: 8
+  distanciaJuntarse: 2.5
+  radioEncuentro: 0.8
+  tiempoMaxAcercarse: 8
+  esperaEntreEncuentros: 20
+  esperaEntreSaludos: 15
+  duracionSocial: 6
+  extraPorCompanero: 3
+  duracionDiscusion: 10
+  intervaloEnfado: 1.5
+  enfadoInicial: 40
+  cambioEnfado: 10
+  limiteEnfado: 100
+  umbralCalma: 60
+  calmaPorRecienLlegado: 20
+  resistenciaMaxima: 100
+  danoPorSegundo: 12
+  recuperacionPorSegundo: 3
+  umbralHuida: 0.3
+  probHuidaPorSegundo: 0.15
+  distanciaHuida: 10
+  multiplicadorHuida: 1.5
+  probBorracho: 0.3
+  duracionBorrachera: 30
+  multiplicadorVelocidadBorracho: 0.6
+  agresividadExtraBorracho: 0.25
+  triggerSaludar: Saludar
+  triggerFumar: 
+  triggerBailar: Bailar2
+  triggerDiscutir: Interactuar
+  triggerPelear: Pelear
+  triggerBorracho: 
+  triggerFinAccion: FinInteractuar
 --- !u!95 &1570082608 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: e1573ccae6b08ad4fbf50de821af89a1, type: 3}
@@ -66582,7 +66705,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   aldeanoGen: {fileID: 1671050279}
+  animator: {fileID: 0}
   trabajo: {fileID: -1612503527, guid: b287a7e37d3b16b459e4748405e61cb5, type: 3}
+  bando: 0
+  caracterSegunBando: 1
+  agresividad: 0.5
+  sociabilidad: 0.5
+  rangoDeteccion: 8
+  distanciaJuntarse: 2.5
+  radioEncuentro: 0.8
+  tiempoMaxAcercarse: 8
+  esperaEntreEncuentros: 20
+  esperaEntreSaludos: 15
+  duracionSocial: 6
+  extraPorCompanero: 3
+  duracionDiscusion: 10
+  intervaloEnfado: 1.5
+  enfadoInicial: 40
+  cambioEnfado: 10
+  limiteEnfado: 100
+  umbralCalma: 60
+  calmaPorRecienLlegado: 20
+  resistenciaMaxima: 100
+  danoPorSegundo: 12
+  recuperacionPorSegundo: 3
+  umbralHuida: 0.3
+  probHuidaPorSegundo: 0.15
+  distanciaHuida: 10
+  multiplicadorHuida: 1.5
+  probBorracho: 0.3
+  duracionBorrachera: 30
+  multiplicadorVelocidadBorracho: 0.6
+  agresividadExtraBorracho: 0.25
+  triggerSaludar: Saludar
+  triggerFumar: Fumar
+  triggerBailar: Bailar
+  triggerDiscutir: Discutir
+  triggerPelear: Pelear
+  triggerBorracho: Borracho
+  triggerFinAccion: FinAccion
 --- !u!114 &1671050284
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73285,7 +73446,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   aldeanoGen: {fileID: 1857426290}
+  animator: {fileID: 0}
   trabajo: {fileID: 0}
+  bando: 0
+  caracterSegunBando: 1
+  agresividad: 0.5
+  sociabilidad: 0.5
+  rangoDeteccion: 8
+  distanciaJuntarse: 2.5
+  radioEncuentro: 0.8
+  tiempoMaxAcercarse: 8
+  esperaEntreEncuentros: 20
+  esperaEntreSaludos: 15
+  duracionSocial: 6
+  extraPorCompanero: 3
+  duracionDiscusion: 10
+  intervaloEnfado: 1.5
+  enfadoInicial: 40
+  cambioEnfado: 10
+  limiteEnfado: 100
+  umbralCalma: 60
+  calmaPorRecienLlegado: 20
+  resistenciaMaxima: 100
+  danoPorSegundo: 12
+  recuperacionPorSegundo: 3
+  umbralHuida: 0.3
+  probHuidaPorSegundo: 0.15
+  distanciaHuida: 10
+  multiplicadorHuida: 1.5
+  probBorracho: 0.3
+  duracionBorrachera: 30
+  multiplicadorVelocidadBorracho: 0.6
+  agresividadExtraBorracho: 0.25
+  triggerSaludar: Saludar
+  triggerFumar: Fumar
+  triggerBailar: Bailar
+  triggerDiscutir: Discutir
+  triggerPelear: Pelear
+  triggerBorracho: Borracho
+  triggerFinAccion: FinAccion
 --- !u!195 &1857426285
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -79074,7 +79273,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   aldeanoGen: {fileID: 2040180800}
+  animator: {fileID: 2040180802}
   trabajo: {fileID: -1612503527, guid: b287a7e37d3b16b459e4748405e61cb5, type: 3}
+  bando: 0
+  caracterSegunBando: 0
+  agresividad: 1
+  sociabilidad: 0.5
+  rangoDeteccion: 8
+  distanciaJuntarse: 2.5
+  radioEncuentro: 0.8
+  tiempoMaxAcercarse: 8
+  esperaEntreEncuentros: 20
+  esperaEntreSaludos: 15
+  duracionSocial: 6
+  extraPorCompanero: 3
+  duracionDiscusion: 10
+  intervaloEnfado: 1.5
+  enfadoInicial: 40
+  cambioEnfado: 10
+  limiteEnfado: 100
+  umbralCalma: 60
+  calmaPorRecienLlegado: 20
+  resistenciaMaxima: 100
+  danoPorSegundo: 12
+  recuperacionPorSegundo: 3
+  umbralHuida: 0.3
+  probHuidaPorSegundo: 0.15
+  distanciaHuida: 10
+  multiplicadorHuida: 1.5
+  probBorracho: 0.3
+  duracionBorrachera: 30
+  multiplicadorVelocidadBorracho: 0.6
+  agresividadExtraBorracho: 0.25
+  triggerSaludar: Saludar
+  triggerFumar: 
+  triggerBailar: Bailar
+  triggerDiscutir: Interactuar
+  triggerPelear: Pelear
+  triggerBorracho: 
+  triggerFinAccion: FinInteractuar
 --- !u!195 &2040180799
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -81586,13 +81823,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2094144378}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1895.9802, y: -2.26, z: 107.30314}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 21.519165, y: -0.469303, z: -11.503128}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1038423548}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 654032308}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &2094144384
 BoxCollider:
@@ -85845,7 +86082,6 @@ SceneRoots:
   - {fileID: 449762757}
   - {fileID: 59364787}
   - {fileID: 950661281}
-  - {fileID: 2094144383}
   - {fileID: 638708939}
   - {fileID: 44624981}
   - {fileID: 654685027}
