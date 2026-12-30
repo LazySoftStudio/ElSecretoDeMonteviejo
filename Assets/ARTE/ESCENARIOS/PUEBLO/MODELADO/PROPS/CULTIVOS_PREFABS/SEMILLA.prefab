@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4521026341469187991
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.28843
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.28843
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.28843
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1862.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.477
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 51.332
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      propertyPath: m_Name
+      value: SEMILLA
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6646188019634299807}
+  m_SourcePrefab: {fileID: 100100000, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+--- !u!1 &3637923684044853958 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ff0c49219945df741ab3bcd6b2199827, type: 3}
+  m_PrefabInstance: {fileID: 4521026341469187991}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6646188019634299807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3637923684044853958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65ee82f4720dcc04eb87ceea93dcb349, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipo: PLANTA
+  crecimientoPorRiego: 20
+  consumo: 2
+  fases:
+  - {fileID: 3637923684044853958}
+  - {fileID: 919132149155446097, guid: 827aa9158d4299a47aeb65d2014d53ec, type: 3}
+  - {fileID: 919132149155446097, guid: 6b8f2109c86b1e441a93e7730141761d, type: 3}
+  crecimiento: 0
+  regado: 0

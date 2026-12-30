@@ -5,6 +5,8 @@ public class Huerto : MonoBehaviour
     [SerializeField] Transform[] parcelas;
     [SerializeField] Cultivo prefabCultivo;
 
+    [SerializeField] float posicion = 1;
+
     Cultivo[] cultivos;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -53,7 +55,7 @@ public class Huerto : MonoBehaviour
 
     public void Plantar(int i)
     {
-        cultivos[i] = Instantiate(prefabCultivo, parcelas[i].position, Quaternion.identity, transform);
+        cultivos[i] = Instantiate(prefabCultivo, parcelas[i].position + Vector3.up * posicion, prefabCultivo.transform.rotation);
     }
 
     public void Recolectar(Cultivo cultivo)

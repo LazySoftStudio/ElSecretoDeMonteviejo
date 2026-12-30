@@ -9,6 +9,8 @@ TagManager:
   - TargetBosque
   - Mundo
   - "Se\xF1orMisterioso"
+  - Perro
+  - Caballo
   layers:
   - Default
   - TransparentFX

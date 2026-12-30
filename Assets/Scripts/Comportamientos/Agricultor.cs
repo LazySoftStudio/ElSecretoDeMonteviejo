@@ -33,6 +33,8 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
     bool acariciado;
     bool esNoche;
     float tiempo;
+    Vector3 destinoActual;
+    bool caminando;
 
     void Awake()
     {
@@ -200,6 +202,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
     public void Parar()
     {
         tiempo = 0f;
+        caminando = false;
         if (agent.isOnNavMesh) agent.ResetPath();
         if (animator != null) animator.Play("Locomocion");
     }
@@ -220,17 +223,31 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
 
     bool IrA(Vector3 destino)
     {
-        Vector3 distancia = destino - transform.position;
-        distancia.y = 0;
-
-        if (distancia.magnitude > 1.5f)
+        if (!agent.isOnNavMesh)
         {
-            agent.SetDestination(destino);
+            Debug.Log("AGRICULTOR: no está sobre el navmesh");
             return false;
         }
 
-        agent.ResetPath();
-        return true;
+        Vector3 distancia = destino - transform.position;
+        distancia.y = 0;
+
+        if (distancia.magnitude <= 1.5f)
+        {
+            caminando = false;
+            agent.ResetPath();
+            return true;
+        }
+
+        if (!caminando || destino != destinoActual)
+        {
+            agent.isStopped = false;
+            caminando = agent.SetDestination(destino);
+            destinoActual = destino;
+        }
+
+        Debug.Log($"AGRICULTOR: faltan {distancia.magnitude:F1} m, ruta {agent.pathStatus}, velocidad {agent.velocity.magnitude:F1}");
+        return false;
     }
 
     Status AStatus(bool b) => b ? Status.Success : Status.Failure;
