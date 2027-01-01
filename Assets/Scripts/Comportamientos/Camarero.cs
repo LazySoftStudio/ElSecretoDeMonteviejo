@@ -47,20 +47,6 @@ public class Camarero : MonoBehaviour, IInteractive
     [SerializeField] private Sprite iconoRecoger;
     [SerializeField] private Sprite iconoSentarse;
 
-    [Header("Frases")]
-    [SerializeField] private string[] frasesAbrir;
-    [SerializeField] private string[] frasesCerrar;
-    [SerializeField] private string[] frasesNuevoCliente;
-    [SerializeField] private string[] frasesComanda;
-    [SerializeField] private string[] frasesCharla;
-    [SerializeField] private string[] frasesPreparar;
-    [SerializeField] private string[] frasesServir;
-    [SerializeField] private string[] frasesClienteIdo;
-    [SerializeField] private string[] frasesBeber;
-    [SerializeField] private string[] frasesRecoger;
-    [SerializeField] private string[] frasesSentarse;
-    [SerializeField] private string[] frasesEsperar;
-
     public event Action AntonioInteractua;
 
     private NavMeshAgent agente;
@@ -74,7 +60,6 @@ public class Camarero : MonoBehaviour, IInteractive
     private Vector3 puntoMirar;
     private string animacionActual = "";
     private float espera;
-    private float tiempoCharla;
     private float levantandose;
     private float atascado;
     private bool haLlegado;
@@ -92,18 +77,6 @@ public class Camarero : MonoBehaviour, IInteractive
         colisiones = GetComponentsInChildren<Collider>();
         antonio = GameObject.FindWithTag("Player").transform;
         SoltarTodo();
-    }
-
-    void OnEnable()
-    {
-        bar.NuevoCliente += OnNuevoCliente;
-        bar.ClienteSeHaIdo += OnClienteSeHaIdo;
-    }
-
-    void OnDisable()
-    {
-        bar.NuevoCliente -= OnNuevoCliente;
-        bar.ClienteSeHaIdo -= OnClienteSeHaIdo;
     }
 
     void Update()
@@ -144,7 +117,6 @@ public class Camarero : MonoBehaviour, IInteractive
         SoltarTodo();
         bar.hayCamarero = false;
         foreach (Collider colision in colisiones) colision.enabled = false;
-        bocadillo.Decir(frasesCerrar);
         Empezar(bar.puerta.position, 0.3f, bar.puerta.position, 0f, "", null);
     }
 
@@ -161,7 +133,6 @@ public class Camarero : MonoBehaviour, IInteractive
         if (!primeraVez) transform.position = bar.puerta.position;
         agente.enabled = true;
         bar.hayCamarero = true;
-        if (!primeraVez) bocadillo.Decir(frasesAbrir);
         primeraVez = false;
     }
 
@@ -191,8 +162,6 @@ public class Camarero : MonoBehaviour, IInteractive
     {
         float tiempo = tiempoComanda * (1f + sociabilidad);
         EmpezarAqui(clienteActual.transform.position, tiempo, "Apuntar", iconoComanda);
-        tiempoCharla = UnityEngine.Random.value < sociabilidad ? tiempo * 0.4f : 0f;
-        bocadillo.Decir(frasesComanda);
         bar.ComandaTomada(clienteActual);
     }
 
@@ -203,18 +172,11 @@ public class Camarero : MonoBehaviour, IInteractive
             SoltarTodo();
             return Status.Failure;
         }
-        bool terminado = HaTerminado();
-        if (tiempoCharla > 0 && espera < tiempoCharla)
-        {
-            tiempoCharla = 0f;
-            bocadillo.Decir(frasesCharla);
-        }
-        return terminado ? Status.Success : Status.Running;
+        return HaTerminado() ? Status.Success : Status.Running;
     }
 
     public void PrepararPedido()
     {
-        bocadillo.Decir(frasesPreparar);
         Empezar(bar.barra.position, 0.1f, bar.barra.position + bar.barra.forward, tiempoPreparacion, "Preparar", iconoPedido);
     }
 
@@ -230,7 +192,6 @@ public class Camarero : MonoBehaviour, IInteractive
         if (estado == Status.Success)
         {
             SoltarTodo();
-            bocadillo.Decir(frasesServir);
             bar.PedidoServido(clienteActual);
         }
         return estado;
@@ -239,7 +200,6 @@ public class Camarero : MonoBehaviour, IInteractive
     // beber agua
     public void BeberAgua()
     {
-        bocadillo.Decir(frasesBeber);
         Empezar(bar.barra.position, 0.1f, bar.barra.position + bar.barra.forward, tiempoBeber, "Beber", iconoBeber);
     }
 
@@ -257,7 +217,6 @@ public class Camarero : MonoBehaviour, IInteractive
     {
         mesaActual = bar.GetMesaSucia(transform.position);
         Vector3 pos = mesaActual.tablero.position;
-        bocadillo.Decir(frasesRecoger);
         Empezar(bar.PuntoCerca(pos), 0.2f, pos, tiempoRecoger, "Inclinarse", iconoRecoger);
     }
 
@@ -291,7 +250,6 @@ public class Camarero : MonoBehaviour, IInteractive
     public void Sentarse()
     {
         Transform silla = bar.GetSillaLibre();
-        bocadillo.Decir(frasesSentarse);
         Empezar(silla.position + silla.forward * 0.3f, 0.05f, silla.position + silla.forward * 3f, tiempoSentado, "Sentado", iconoSentarse);
     }
 
@@ -303,7 +261,6 @@ public class Camarero : MonoBehaviour, IInteractive
 
     public void EsperarEnLaBarra()
     {
-        if (UnityEngine.Random.value < 0.3f) bocadillo.Decir(frasesEsperar);
         Empezar(bar.barra.position, 0.1f, bar.barra.position + bar.barra.forward, tiempoEsperaBarra, "", null);
     }
 
@@ -324,7 +281,6 @@ public class Camarero : MonoBehaviour, IInteractive
     {
         dialogoAbierto = false;
         esperaDialogo = 1f;
-        bocadillo.Callar();
         bocadillo.PonerIcono(null);
         if (!Sentado() && !LlevaAlgo()) animator.SetBool("Hablar", true);
     }
@@ -491,15 +447,5 @@ public class Camarero : MonoBehaviour, IInteractive
         platosSucios.SetActive(false);
         vaso.SetActive(false);
         animator.SetBool("Bandeja", false);
-    }
-
-    private void OnNuevoCliente()
-    {
-        if (!parado) bocadillo.Decir(frasesNuevoCliente);
-    }
-
-    private void OnClienteSeHaIdo()
-    {
-        if (!parado) bocadillo.Decir(frasesClienteIdo);
     }
 }

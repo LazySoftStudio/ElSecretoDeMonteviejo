@@ -39,9 +39,9 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: 84bfdf5aa14040a4abd02586a00bdf59, type: 3}
-        m_Scale: {x: 0.84, y: 0.8}
-        m_Offset: {x: 0.08, y: 0.09}
+        m_Texture: {fileID: 2800000, guid: 37efbcaf0094cdb4fb809a16a9d4db68, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -63,9 +63,9 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 84bfdf5aa14040a4abd02586a00bdf59, type: 3}
-        m_Scale: {x: 0.84, y: 0.8}
-        m_Offset: {x: 0.08, y: 0.09}
+        m_Texture: {fileID: 2800000, guid: 37efbcaf0094cdb4fb809a16a9d4db68, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -119,7 +119,7 @@ Material:
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Smoothness: 0.5
+    - _Smoothness: 0.55
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1

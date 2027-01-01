@@ -55,9 +55,6 @@ public class Bar : MonoBehaviour
     [SerializeField] private float sacarSilla = 0.45f;
     [HideInInspector] public bool hayCamarero = false;
 
-    public event Action NuevoCliente;
-    public event Action ClienteSeHaIdo;
-
     private List<Pedido> pedidos = new List<Pedido>();
     private AldeanoGenerico enDescanso;
     private AldeanoGenerico enBanio;
@@ -306,7 +303,6 @@ public class Bar : MonoBehaviour
         pedidos.Remove(pedido);
         pedidos.Add(pedido);
         pedido.estado = EstadoPedido.Esperando;
-        if (hayCamarero) NuevoCliente?.Invoke();
     }
 
     private IEnumerator Levantarse(Pedido pedido, float ganasComer)
@@ -401,7 +397,6 @@ public class Bar : MonoBehaviour
     private void Marcharse(Pedido pedido)
     {
         StartCoroutine(Levantarse(pedido, 0.3f));
-        ClienteSeHaIdo?.Invoke();
     }
 
     private void Soltar(Pedido pedido)
