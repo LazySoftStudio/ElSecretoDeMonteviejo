@@ -119,7 +119,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
         if (parcela < 0) return Status.Failure;
 
         if (!IrA(huerto.PosicionParcela(parcela))) return Status.Running; 
-        if (!Animacion("Plantar", tiempoPlantar)) return Status.Running; 
+        if (!Animacion("PLANTAR", tiempoPlantar)) return Status.Running; 
 
         huerto.Plantar(parcela);
         
@@ -133,7 +133,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
         if (cultivo == null) return Status.Failure;
 
         if (!IrA(cultivo.transform.position)) return Status.Running; 
-        if (!Animacion("Recolectar", tiempoRecolectar)) return Status.Running; 
+        if (!Animacion("RECOLECTAR", tiempoRecolectar)) return Status.Running; 
 
         huerto.Recolectar(cultivo);
         
@@ -143,7 +143,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
     public Status CogerAgua()
     {
         if (!IrA(pozo.position)) return Status.Running;
-        if (!Animacion("CogerAgua", tiempoCogerAgua)) return Status.Running;
+        if (!Animacion("COGER_AGUA", tiempoCogerAgua)) return Status.Running;
 
         nivelRegadera = capacidadRegadera;
         return Status.Success;
@@ -156,7 +156,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
         if (cultivo == null) return Status.Failure;
 
         if (!IrA(cultivo.transform.position)) return Status.Running; 
-        if (!Animacion("Regar", tiempoRegar)) return Status.Running; 
+        if (!Animacion("REGAR", tiempoRegar)) return Status.Running; 
 
         cultivo.Regar();
         nivelRegadera -= cultivo.consumo;
@@ -172,7 +172,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
 
     public Status Descansar()
     {
-        Animacion("Descansar", tiempoEspera);
+        Animacion("DESCANSAR", tiempoEspera);
         return Status.Running;
     }
 
@@ -181,10 +181,9 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
     {
         agent.ResetPath();
         bool esCaballo = animal != null && animal.CompareTag("Caballo");
-        //Hacer animación acariciar
+        string nombre = esCaballo ? "ACARICIAR_CABALLO" : "ACARICIAR_PERRO";
 
-        tiempo += Time.deltaTime;
-        if (tiempo < tiempoAcariciar) return Status.Running; ;
+        if (!Animacion(nombre, tiempoAcariciar)) return Status.Running;
 
         acariciado = true;
         return Status.Success;
@@ -195,7 +194,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
 
     public Status Esperar()
     {
-        if (!Animacion("Locomocion", tiempoEspera)) return Status.Running;
+        if (!Animacion("DESCANSAR", tiempoEspera)) return Status.Running;
         return Status.Success;
     }
 
@@ -204,7 +203,7 @@ public class Agricultor : MonoBehaviour// se han comentado cosas porque dan erro
         tiempo = 0f;
         caminando = false;
         if (agent.isOnNavMesh) agent.ResetPath();
-        if (animator != null) animator.Play("Locomocion");
+        if (animator != null) animator.Play("DESCANSAR");
     }
 
 

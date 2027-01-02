@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 1066905630937162647}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -24.697628, y: 14.567795, z: -21.47808}
+  m_LocalPosition: {x: -24.7, y: 14.57, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -113,7 +113,7 @@ Transform:
   m_GameObject: {fileID: 1788950565087699481}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 24.524128, y: 14.567795, z: -21.47808}
+  m_LocalPosition: {x: 24.52, y: 14.57, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -199,7 +199,7 @@ Transform:
   m_GameObject: {fileID: 1799783588911832185}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.09548044, y: -14.493391, z: -21.47808}
+  m_LocalPosition: {x: -0.1, y: -14.49, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -285,7 +285,7 @@ Transform:
   m_GameObject: {fileID: 3657303780727662915}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.09548044, y: 14.567795, z: -21.47808}
+  m_LocalPosition: {x: -0.1, y: 14.57, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -371,7 +371,7 @@ Transform:
   m_GameObject: {fileID: 4853054180573997108}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.09548044, y: -43.554573, z: -21.47808}
+  m_LocalPosition: {x: -0.1, y: -43.55, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -457,7 +457,7 @@ Transform:
   m_GameObject: {fileID: 5111637669469930190}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 24.524128, y: -43.554573, z: -21.47808}
+  m_LocalPosition: {x: 24.52, y: -43.55, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -543,7 +543,7 @@ Transform:
   m_GameObject: {fileID: 5499589382427370767}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -24.697628, y: 43.628983, z: -21.47808}
+  m_LocalPosition: {x: -24.7, y: 43.63, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -629,7 +629,7 @@ Transform:
   m_GameObject: {fileID: 5756230625368891411}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.09548044, y: 43.628983, z: -21.47808}
+  m_LocalPosition: {x: -0.1, y: 43.63, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -715,7 +715,7 @@ Transform:
   m_GameObject: {fileID: 6214254489715799572}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -24.697628, y: -14.493391, z: -21.47808}
+  m_LocalPosition: {x: -24.7, y: -14.49, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -801,7 +801,7 @@ Transform:
   m_GameObject: {fileID: 6312221520528448113}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 24.524128, y: 43.628983, z: -21.47808}
+  m_LocalPosition: {x: 24.52, y: 43.63, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -887,7 +887,7 @@ Transform:
   m_GameObject: {fileID: 8341426448818405986}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 24.524128, y: -14.493391, z: -21.47808}
+  m_LocalPosition: {x: 24.52, y: -14.49, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -973,7 +973,7 @@ Transform:
   m_GameObject: {fileID: 8857982309202616893}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -24.697628, y: -43.554573, z: -21.47808}
+  m_LocalPosition: {x: -24.7, y: -43.55, z: -21.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1044,6 +1044,7 @@ GameObject:
   - component: {fileID: 4641012176592135589}
   - component: {fileID: 7461576957266334063}
   - component: {fileID: 7673144940526314988}
+  - component: {fileID: 5418059834817002408}
   m_Layer: 0
   m_Name: HUERTO_PARCELAS
   m_TagString: Untagged
@@ -1060,7 +1061,7 @@ Transform:
   m_GameObject: {fileID: 8974588588464681146}
   serializedVersion: 2
   m_LocalRotation: {x: -0.0025218315, y: 0.70710236, z: 0.70710224, w: 0.0025218525}
-  m_LocalPosition: {x: -1887.3, y: -2.9099998, z: 33.9}
+  m_LocalPosition: {x: -1887.3, y: -3, z: 33.9}
   m_LocalScale: {x: 0.29500777, y: 0.31939, z: 0.31939}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1144,7 +1145,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   parcelas:
-  - {fileID: 3207413926699607522}
   - {fileID: 1473713090201505027}
   - {fileID: 2965981262623675267}
   - {fileID: 8456735419753679549}
@@ -1156,5 +1156,28 @@ MonoBehaviour:
   - {fileID: 6053730819533856495}
   - {fileID: 261686196732109090}
   - {fileID: 6864278191161820877}
-  prefabCultivo: {fileID: 6646188019634299807, guid: 25bbd6fef1c4f194e9ff9e7d2745900b, type: 3}
-  posicion: 3
+  - {fileID: 3207413926699607522}
+  prefabCultivo: {fileID: 5052369379054920274, guid: 25bbd6fef1c4f194e9ff9e7d2745900b, type: 3}
+  posicion: 7.5
+--- !u!64 &5418059834817002408
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8974588588464681146}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3987921095098164380, guid: e34858d49d21d494e90eef3a0234319e, type: 3}

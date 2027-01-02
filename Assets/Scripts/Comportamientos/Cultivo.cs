@@ -11,8 +11,12 @@ public class Cultivo : MonoBehaviour
     [SerializeField] GameObject[] fases;
 
     [Header("Estado")]
+    [SerializeField] int fase = -1;
     [SerializeField] float crecimiento = 0f;
     [SerializeField] bool regado = false;
+
+    GameObject modelo;
+    
 
     void Start()
     {
@@ -42,10 +46,14 @@ public class Cultivo : MonoBehaviour
     {
         if (fases == null || fases.Length == 0) return;
 
-        int faseActual = Mathf.FloorToInt(crecimiento / 100 * (fases.Length - 1));
-        for (int i = 0; i < fases.Length; i++)
-        {
-            fases[i].SetActive(i == faseActual);
-        }
+        int nuevaFase = Mathf.FloorToInt(crecimiento / 100 * (fases.Length - 1));
+        if (nuevaFase == fase) return;
+
+        fase = nuevaFase;
+        if (modelo != null) Destroy(modelo);
+        modelo = Instantiate(fases[fase], transform);
+        modelo.transform.localPosition = Vector3.zero;
+        modelo.transform.rotation = Quaternion.Euler(-90f, 0f, 0f);
+        modelo.SetActive(true);
     }
 }

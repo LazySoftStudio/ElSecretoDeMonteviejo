@@ -1,0 +1,397 @@
+fileFormatVersion: 2
+guid: fb04ba7b0df91354da0b8768b0a2bc74
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: RECOLECTAR
+      takeName: Farm_Harvest
+      internalID: 2633757520650125052
+      firstFrame: 0
+      lastFrame: 55
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: PLANTAR
+      takeName: Farm_PlantSeed
+      internalID: -1971173160782352770
+      firstFrame: 0
+      lastFrame: 66
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: REGAR
+      takeName: Farm_Watering
+      internalID: -3852772820307663748
+      firstFrame: 0
+      lastFrame: 91
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Meditate
+      takeName: Meditate
+      internalID: -7343078987372079968
+      firstFrame: 0
+      lastFrame: 34
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: DESCANSAR
+      takeName: Sit_Ground_Idle
+      internalID: -1465985804377915428
+      firstFrame: 0
+      lastFrame: 71
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: exported-model(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: root
+      parentName: exported-model(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.70711386, y: 0, z: -0, w: 0.70709974}
+      scale: {x: 1, y: 1.00002, z: 1.00002}
+    - name: pelvis
+      parentName: root
+      position: {x: -0.000055322264, y: 0.00089018553, z: 0.009032617}
+      rotation: {x: 0.74593836, y: -0.017537264, z: -0.01618136, w: 0.6655874}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine_01
+      parentName: pelvis
+      position: {x: 3.5019717e-18, y: 0.0010709233, z: 5.755573e-11}
+      rotation: {x: -0.06469856, y: 0, z: -0, w: 0.99790484}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine_02
+      parentName: spine_01
+      position: {x: -1.3730424e-17, y: 0.0012775601, z: -1.1511146e-10}
+      rotation: {x: 0.015381271, y: -0.00012207356, z: -0.00024414717, w: 0.9998817}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine_03
+      parentName: spine_02
+      position: {x: 3.0637961e-18, y: 0.0014551003, z: -9.592622e-12}
+      rotation: {x: -0.00073244446, y: -0.00033570372, z: -0.00021362964, w: 0.99999964}
+      scale: {x: 0.99999994, y: 0.9999997, z: 0.99999964}
+    - name: clavicle_l
+      parentName: spine_03
+      position: {x: -0.00012137416, y: 0.0015569614, z: 0.00040292714}
+      rotation: {x: -0.5360635, y: 0.31934538, z: 0.35112822, w: 0.6981142}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.99999976}
+    - name: upperarm_l
+      parentName: clavicle_l
+      position: {x: -0.00095559563, y: 0.0012163145, z: -0.00038447976}
+      rotation: {x: -0.19815917, y: 0.68284976, z: -0.26307523, w: -0.6521047}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1.0000001}
+    - name: lowerarm_l
+      parentName: upperarm_l
+      position: {x: 0.000047635178, y: 0.002963461, z: -0.000106771455}
+      rotation: {x: 0.009593666, y: -0.043875247, z: -0.018866539, w: 0.9988128}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_l
+      parentName: lowerarm_l
+      position: {x: -0.000010524549, y: 0.0025054815, z: 0.0000015309812}
+      rotation: {x: 0.10614466, y: -0.0074160467, z: 0.016327623, w: 0.99418896}
+      scale: {x: 1, y: 1, z: 1}
+    - name: middle_01_l
+      parentName: hand_l
+      position: {x: -0.00000848557, y: 0.0012704157, z: 0.00012786868}
+      rotation: {x: 0.45980483, y: -0.5512268, z: 0.43057758, w: 0.5471119}
+      scale: {x: 1.0000196, y: 1.0000163, z: 1.0000157}
+    - name: clavicle_r
+      parentName: spine_03
+      position: {x: 0.00012137416, y: 0.0015569614, z: 0.00040292714}
+      rotation: {x: -0.55836743, y: -0.25180817, z: -0.285777, w: 0.7369871}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.99999976}
+    - name: upperarm_r
+      parentName: clavicle_r
+      position: {x: 0.00095559563, y: 0.0012163145, z: -0.00038447976}
+      rotation: {x: 0.22258526, y: 0.6429058, z: -0.30897427, w: 0.6645773}
+      scale: {x: 1, y: 1, z: 1}
+    - name: lowerarm_r
+      parentName: upperarm_r
+      position: {x: -0.000047635178, y: 0.002963461, z: -0.000106771455}
+      rotation: {x: 0.004676259, y: 0.16654913, z: 0.014718723, w: 0.98591226}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_r
+      parentName: lowerarm_r
+      position: {x: 0.000010524549, y: 0.0025054815, z: 0.0000015309812}
+      rotation: {x: 0.098836735, y: 0.0012858954, z: -0.004227055, w: 0.9950939}
+      scale: {x: 1, y: 1, z: 1}
+    - name: middle_01_r
+      parentName: hand_r
+      position: {x: 0.00000848557, y: 0.0012704157, z: 0.00012786868}
+      rotation: {x: 0.45980483, y: 0.5512268, z: -0.43057758, w: 0.5471119}
+      scale: {x: 1.0000196, y: 1.0000163, z: 1.0000157}
+    - name: neck_01
+      parentName: spine_03
+      position: {x: -0.00005291049, y: 0.0021762408, z: 0.000681193}
+      rotation: {x: 0.26136014, y: 0.0001831105, z: 0.0002746663, w: 0.9652413}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head
+      parentName: neck_01
+      position: {x: -0.00012286396, y: 0.002231453, z: -0.0016176143}
+      rotation: {x: -0.29410487, y: -0.09597988, z: 0.0033574738, w: 0.95093584}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_leaf
+      parentName: head
+      position: {x: 0.000008870719, y: 0.0015856855, z: -0.0003490729}
+      rotation: {x: -0.049684837, y: 0, z: -0, w: 0.99876493}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thigh_l
+      parentName: pelvis
+      position: {x: -0.0015215671, y: -0.000279349, z: 0.00047849483}
+      rotation: {x: 0.97651196, y: -0.053459708, z: 0.10128661, w: 0.18250372}
+      scale: {x: 1, y: 1, z: 1}
+    - name: calf_l
+      parentName: thigh_l
+      position: {x: -0.000081008395, y: 0.004065161, z: 0.00008308732}
+      rotation: {x: 0.22144523, y: 0.000122076, z: 0.000030518186, w: 0.9751728}
+      scale: {x: 1, y: 0.9999889, z: 0.9999889}
+    - name: foot_l
+      parentName: calf_l
+      position: {x: -0.000014937153, y: 0.0038621107, z: -0.00054282026}
+      rotation: {x: -0.6144733, y: -0.012201608, z: -0.06092578, w: 0.78648704}
+      scale: {x: 1.0000004, y: 1.0000113, z: 1.0000117}
+    - name: ball_l
+      parentName: foot_l
+      position: {x: 0.000058081852, y: 0.0011317716, z: 0.00019894374}
+      rotation: {x: -0.00012205509, y: 0.9767413, z: -0.21442047, w: -0.00048830244}
+      scale: {x: 0.9999501, y: 0.9999946, z: 0.9999555}
+    - name: ball_leaf_l
+      parentName: ball_l
+      position: {x: 2.47228e-11, y: 0.0008887618, z: -4.9557836e-12}
+      rotation: {x: 0.011352925, y: -0, z: -0, w: 0.99993557}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thigh_r
+      parentName: pelvis
+      position: {x: 0.0015215671, y: -0.000279349, z: 0.00047849483}
+      rotation: {x: 0.95411277, y: 0.0964705, z: -0.27870017, w: 0.051851008}
+      scale: {x: 1.0000005, y: 1.0000361, z: 1.0000356}
+    - name: calf_r
+      parentName: thigh_r
+      position: {x: 0.000081008395, y: 0.004065161, z: 0.00008308732}
+      rotation: {x: 0.14725262, y: -0.0001220748, z: -0.000030518484, w: 0.9890989}
+      scale: {x: 1, y: 1.0000037, z: 1.0000037}
+    - name: foot_r
+      parentName: calf_r
+      position: {x: 0.000014937153, y: 0.0038621107, z: -0.00054282026}
+      rotation: {x: -0.6325268, y: -0.00892625, z: 0.12809671, w: 0.76382023}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ball_r
+      parentName: foot_r
+      position: {x: -0.000058081852, y: 0.0011317716, z: 0.00019894374}
+      rotation: {x: 0.00012205509, y: 0.9767413, z: -0.21442047, w: 0.00048830244}
+      scale: {x: 1.0000161, y: 1.0000007, z: 1.0000154}
+    - name: ball_leaf_r
+      parentName: ball_r
+      position: {x: -2.47228e-11, y: 0.0008887618, z: -4.9535506e-12}
+      rotation: {x: 0.011352925, y: -0, z: -0, w: 0.99993557}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
